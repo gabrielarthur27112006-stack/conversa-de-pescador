@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Gabriel Arthur Cabral Ribeiro">
+  <meta name="description" content="CineVibe Ultra - Filmes, Séries, Novelas da Globo, Doramas e Desenhos atualizados automaticamente em 4K e 1080p.">
+  <title>CineVibe Ultra — Streaming 4K & 1080p</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGAÇÃO SUPERIOR -->
+  <header class="navbar">
+    <div class="logo">CINEVIBE <span>ULTRA</span></div>
+    <nav class="menu-categorias">
+      <button class="cat-btn ativo" data-categoria="alta">Em Alta</button>
+      <button class="cat-btn" data-categoria="filmes">Filmes Cinema</button>
+      <button class="cat-btn" data-categoria="series">Séries</button>
+      <button class="cat-btn" data-categoria="novelas">Novelas Globo</button>
+      <button class="cat-btn" data-categoria="doramas">Doramas</button>
+      <button class="cat-btn" data-categoria="desenhos">Desenhos</button>
+    </nav>
+    <div class="busca-box">
+      <input type="text" id="campo-busca" placeholder="Pesquisar filme, série, novela...">
+    </div>
+  </header>
+
+  <!-- BANNER DESTAQUE DINÂMICO (ATUALIZADO AUTOMATICAMENTE) -->
+  <section class="hero" id="hero-banner">
+    <div class="hero-overlay"></div>
+    <div class="hero-conteudo">
+      <div class="badges">
+        <span class="badge-4k">4K ULTRA HD</span>
+        <span class="badge-1080">1080p FULL HD</span>
+        <span class="badge-novo" id="hero-nota">★ 9.0</span>
+      </div>
+      <h1 id="hero-titulo">Carregando Catálogo Oficial...</h1>
+      <p id="hero-sinopse">Sincronizando lançamentos de cinema, séries, doramas e novelas em tempo real.</p>
+      <div class="hero-botoes">
+        <button class="btn-assistir" id="hero-btn-assistir">▶ Assistir Agora</button>
+        <button class="btn-detalhes">+ Minha Lista</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO AUTOMÁTICO COM CAPAS ORIGINAIS -->
+  <main class="catalogo-container">
+    <h2 class="titulo-secao" id="titulo-lista">Lançamentos Atualizados Automaticamente</h2>
+    <div class="grid-titulos" id="grid-titulos"></div>
+  </main>
+
+  <!-- MODAL DO PLAYER COM TELA DE CARREGAMENTO ESTILO STREMIO -->
+  <div class="modal-player" id="modal-player">
+    <div class="player-box">
+      <div class="player-topo">
+        <div class="info-topo-player">
+          <span id="player-titulo-filme">Título</span>
+          <span class="badge-hospedeiro" id="player-credito-hospedeiro">Fonte: Acervo Oficial</span>
+        </div>
+        <div class="player-controles-topo">
+          <select id="seletor-qualidade" class="select-qualidade">
+            <option value="4K">2160p (4K Ultra HD)</option>
+            <option value="1080p" selected>1080p (Full HD)</option>
+            <option value="720p">720p (HD)</option>
+          </select>
+          <button class="btn-fechar" onclick="fecharPlayer()">✕ Fechar</button>
+        </div>
+      </div>
+
+      <!-- TELA DE CARREGAMENTO ESTILO STREMIO (CAPA ORIGINAL + FUNDO DESFOCADO + 1 ANÚNCIO) -->
+      <div class="tela-stremio-loading" id="tela-stremio-loading">
+        <div class="stremio-backdrop" id="stremio-backdrop"></div>
+        <div class="stremio-conteudo">
+          <img id="stremio-poster" src="" alt="Capa Original" class="stremio-poster-animado">
+          <h3 id="stremio-titulo-load">Preparando transmissão em 4K...</h3>
+          <p class="stremio-credito-load" id="stremio-credito-load">Hospedado por: Parceiro Verificado</p>
+          <div class="barra-progresso-stremio">
+            <div class="progresso-fill" id="progresso-fill"></div>
+          </div>
+          <span class="aviso-ad-rapido">1 anúncio rápido de pré-carregamento (<span id="contador-ad">5</span>s)</span>
+        </div>
+      </div>
+
+      <!-- ÁREA DO VÍDEO PRINCIPAL -->
+      <div class="tela-video" id="tela-video" style="display: none;">
+        <video id="video-principal" controls playsinline>
+          <source id="video-source" src="" type="video/mp4">
+          Seu navegador ou TV não suporta este formato.
+        </video>
+        <div class="barra-creditos-rodape-player">
+          <span>🎬 Player CineVibe Ultra • <strong>Créditos da Hospedagem:</strong> <span id="credito-final-player">Acervo Comunitário</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RODAPÉ OFICIAL COM SUA AUTORIA -->
+  <footer class="rodape-oficial">
+    <div class="rodape-logo">CINEVIBE <span>ULTRA</span></div>
+    <p>Desenvolvido e criado por <strong>Gabriel Arthur Cabral Ribeiro</strong></p>
+    <p class="rodape-sub">Compatível com Smart TVs (Samsung Tizen / LG WebOS), Android, iOS e PC • Todos os direitos reservados © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
