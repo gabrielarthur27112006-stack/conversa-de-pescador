@@ -1,8 +1,15 @@
-# pixel vibe 4k
-# 🎨 PIXELVIBE 4K ULTRA
+# 🎣 Conversa de Pescador | Portal Oficial
 
-Transforme o ecrã do seu PC, tablet ou smartphone com o **PixelVibe 4K**, a sua galeria moderna de papéis de parede estáticos em altíssima resolução (4K Ultra HD) e Live Wallpapers animados em vídeo. 
+Site oficial desenvolvido para o canal de YouTube **Conversa de Pescador** com Juarez Ribeiro. 
 
-Navegue por categorias exclusivas que reúnem clássicos do cinema e ação (como Rambo, Rocky e Cobra), séries de sucesso (Stranger Things, Cobra Kai, Teen Wolf), animes, super-heróis da Marvel e DC, além de ícones da música como Michael Jackson e BTS. Com visualização instantânea e transferência direta, personalize os seus dispositivos com estilo.
+### 🌟 O que o site inclui:
+* **Vídeos em Tempo Real:** Sincronização automática com o canal oficial do YouTube (`@conversadepescador192`).
+* **Enciclopédia Marinha:** Guia completo de espécies, alertando sobre peixes venenosos (como o Peixe Beatriz) e espécies protegidas por lei.
+* **Segredos das Profundezas:** Explicação detalhada das camadas oceânicas e criaturas abissais.
+* **Cozinha do Pescador:** Receitas autênticas de caranguejo de Olinda, lagosta e camarão.
+* **Montador de Traia:** Ferramenta interativa para escolher o equipamento de pesca ideal.
 
-**Desenvolvido e criado por Gabriel Arthur Cabral Ribeiro** © 2026
+### 🚀 Tecnologias Utilizadas:
+* HTML5 / CSS3 / JavaScript (Vanilla)
+* Tailwind CSS
+* API RSS2JSON para integração com o YouTube
