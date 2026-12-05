@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conversa de Pescador | Juarez Ribeiro - Guia Definitivo do Mar, Peixes & Abismos</title>
+  <meta name="description" content="Portal oficial do canal Conversa de Pescador com Juarez Ribeiro. 816 inscritos e 111 vídeos. Guia completo de peixes, abismos marinhos, receitas e vídeos de Itamaracá, Pau Amarelo, Olinda e Portugal." />
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased selection:bg-cyan-500 selection:text-slate-950">
+
+  <!-- NAVEGAÇÃO FIXA -->
+  <header class="fixed top-0 w-full z-50 bg-[#030b17]/90 backdrop-blur-md border-b border-cyan-500/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="#inicio" class="flex items-center gap-3 shrink-0">
+        <div class="w-11 h-11 rounded-full bg-gradient-to-tr from-amber-500 to-cyan-400 p-0.5 shadow-lg shadow-cyan-500/20">
+          <img src="juarez.jpg" onerror="this.src='https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=200&q=80'" alt="Juarez Ribeiro" class="w-full h-full object-cover rounded-full" />
+        </div>
+        <div>
+          <span class="font-display font-extrabold text-base sm:text-lg tracking-tight text-white block leading-none">
+            CONVERSA DE <span class="text-cyan-400">PESCADOR</span>
+          </span>
+          <span class="text-[11px] text-amber-400 font-semibold tracking-wider uppercase">Juarez Ribeiro • 816 Inscritos</span>
+        </div>
+      </a>
+
+      <nav class="hidden xl:flex items-center gap-4 text-xs font-bold uppercase tracking-wider text-slate-300">
+        <a href="#videos" class="hover:text-cyan-400 transition">Vídeos & Shorts</a>
+        <a href="#sobre-canal" class="hover:text-cyan-400 transition">Lugares & Histórias</a>
+        <a href="#peixes" class="hover:text-cyan-400 transition">Enciclopédia de Peixes</a>
+        <a href="#profundezas" class="hover:text-cyan-400 transition">Abismos & Peixes Raros</a>
+        <a href="#gastronomia" class="hover:text-cyan-400 transition">Receitas</a>
+        <a href="#guia-criador" class="text-amber-400 hover:text-amber-300 transition">Manual YouTube</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button onclick="shareSiteWhatsApp()" title="Compartilhar no WhatsApp"
+                class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs px-3.5 py-2.5 rounded-full flex items-center gap-1.5 transition">
+          <span>📲 Divulgar</span>
+        </button>
+        <a href="https://www.youtube.com/channel/UCskD-SwKij7DY4oorlTcGvQ?sub_confirmation=1" target="_blank" rel="noopener noreferrer"
+           class="bg-red-600 hover:bg-red-500 text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-full flex items-center gap-2 shadow-lg shadow-red-600/30 transition transform hover:scale-105">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          <span>Inscrever-se</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION COM FOTO DO TIO E QUANTIDADES OFICIAIS -->
+  <section id="inicio" class="relative pt-28 pb-0 bg-gradient-to-b from-[#041428] via-[#082846] to-[#0c3b61] overflow-hidden">
+    <div id="bubbles-container" class="absolute inset-0 overflow-hidden pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-14 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-500/15 border border-cyan-400/30 text-cyan-300 text-xs font-bold uppercase tracking-widest">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+            Pesca • Culinária • Abismos Marinhos • 816 Inscritos
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-tight">
+            Portal Oficial <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-teal-200 to-amber-400">Conversa de Pescador</span>
+          </h1>
+
+          <p class="text-slate-200 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Bem-vindo ao site oficial do canal de <strong>Juarez Ribeiro</strong>[cite: 3]. Com <strong>816 inscritos</strong> e <strong>111 vídeos publicados</strong>, explore as pescarias nas praias de Pernambuco (Itamaracá, Pau Amarelo, Olinda)[cite: 1, 2], viagens para Braga (Portugal)[cite: 3], enciclopédia completa de peixes e segredos do oceano.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
+            <a href="#videos" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 font-extrabold shadow-lg shadow-amber-500/25 transition transform hover:-translate-y-1">
+              ▶ Assistir Todos os Vídeos
+            </a>
+            <a href="#peixes" class="px-6 py-3.5 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-400/40 text-cyan-200 font-bold backdrop-blur-sm transition">
+              🐟 Guia Completo de Peixes
+            </a>
+            <a href="#profundezas" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold backdrop-blur-sm transition">
+              🌊 Segredos dos Abismos
+            </a>
+          </div>
+
+          <!-- ESTATÍSTICAS OFICIAIS DO CANAL -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-lg mx-auto lg:mx-0">
+            <div>
+              <p class="text-2xl sm:text-3xl font-black text-cyan-400">816</p>
+              <p class="text-xs text-slate-300 uppercase tracking-wider">Inscritos Fiéis</p>
+            </div>
+            <div>
+              <p class="text-2xl sm:text-3xl font-black text-amber-400">111</p>
+              <p class="text-xs text-slate-300 uppercase tracking-wider">Vídeos no Canal</p>
+            </div>
+            <div>
+              <p class="text-2xl sm:text-3xl font-black text-emerald-400">+110 mil</p>
+              <p class="text-xs text-slate-300 uppercase tracking-wider">Visualizações</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FOTO REAL DO TIO EM DESTAQUE -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative group max-w-sm w-full">
+            <div class="absolute -inset-2 bg-gradient-to-r from-cyan-400 via-teal-500 to-amber-500 rounded-3xl blur-lg opacity-50 group-hover:opacity-80 transition duration-500"></div>
+            <div class="relative bg-[#06182c] border-2 border-cyan-400/40 rounded-3xl p-4 shadow-2xl">
+              <div class="relative overflow-hidden rounded-2xl aspect-[4/5] bg-slate-900">
+                <img src="juarez.jpg"
+                     onerror="this.src='https://images.unsplash.com/photo-1516962215378-7fa2e137ae93?auto=format&fit=crop&w=800&q=80'"
+                     alt="Juarez Ribeiro - Conversa de Pescador"
+                     class="w-full h-full object-cover object-top transform group-hover:scale-105 transition duration-700" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#030b17] via-transparent to-transparent"></div>
+                <div class="absolute bottom-4 left-4 right-4">
+                  <span class="px-3 py-1 bg-amber-500 text-slate-950 font-extrabold text-xs rounded-full uppercase">Juarez Ribeiro</span>
+                  <h2 class="text-2xl font-black text-white mt-1">Conversa de Pescador</h2>
+                  <p class="text-xs text-cyan-300">816 Inscritos • Canal Oficial no YouTube</p>
+                </div>
+              </div>
+              <div class="mt-4 flex items-center justify-between px-2 text-xs text-slate-300">
+                <span>📍 Olinda / Itamaracá - PE / Portugal</span>
+                <a href="https://youtube.com/@conversadepescador192?si=xvX6I2NUfzS74pp5" target="_blank" class="text-amber-400 font-bold hover:underline">Canal Oficial ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+         viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+      <defs>
+        <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+      </defs>
+      <g class="parallax">
+        <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(7, 25, 48, 0.5)" />
+        <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(7, 25, 48, 0.7)" />
+        <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(7, 25, 48, 0.9)" />
+        <use xlink:href="#gentle-wave" x="48" y="7" fill="#071930" />
+      </g>
+    </svg>
+  </section>
+
+  <main class="depth-gradient">
+
+    <!-- SEÇÃO 1: VÍDEOS DO CANAL -->
+    <section id="videos" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <div class="inline-flex items-center gap-2 text-emerald-400 font-bold text-xs uppercase tracking-widest mb-1">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            Canal Oficial: @conversadepescador192 (ID: UCskD-SwKij7DY4oorlTcGvQ)
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-black text-white">Todos os Vídeos, Shorts & Posts (111 Vídeos)</h2>
+          <p class="text-slate-400 mt-2 max-w-2xl">Carregamento automático de todas as pescarias, viagens de trem em Portugal, caranguejos em Olinda, alertas de peixes venenosos e momentos épicos[cite: 1, 2, 3].</p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://www.youtube.com/channel/UCskD-SwKij7DY4oorlTcGvQ/videos" target="_blank" rel="noopener noreferrer"
+             class="px-5 py-3 rounded-xl bg-red-600 hover:bg-red-500 text-white font-bold text-sm transition shadow-lg shadow-red-600/20">
+            Ver Todos no YouTube ↗
+          </a>
+          <a href="https://www.youtube.com/channel/UCskD-SwKij7DY4oorlTcGvQ/community" target="_blank" rel="noopener noreferrer"
+             class="px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-white/15 text-white font-bold text-sm transition">
+            Ver Comunidade & Posts 💬
+          </a>
+        </div>
+      </div>
+
+      <div id="feed-status" class="mb-6 text-xs text-cyan-300 bg-cyan-950/40 border border-cyan-500/20 px-4 py-2.5 rounded-xl inline-block">
+        🔄 Sincronizando todos os vídeos, Shorts e postagens do canal de Juarez Ribeiro...
+      </div>
+
+      <div id="youtube-videos-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- SEÇÃO 2: LUGARES & CURIOSIDADES DO CANAL -->
+    <section id="sobre-canal" class="py-20 bg-[#051529]/80 border-y border-cyan-500/15 reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="text-amber-400 font-bold text-sm uppercase tracking-widest">Diário de Bordo & Bastidores</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">Lugares Visitados, Viagens e Curiosidades Reais</h2>
+          <p class="text-slate-400 mt-3">Conheça por onde Juarez Ribeiro já passou gravando conteúdos inesquecíveis para a família.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-14">
+          <div class="glass-card p-6 rounded-2xl border-t-4 border-amber-400">
+            <span class="text-xs font-extrabold uppercase text-amber-400">Pernambuco • Brasil</span>
+            <h3 class="text-lg font-bold text-white mt-1">Ilha de Itamaracá - PE</h3>
+            <p class="text-sm text-slate-300 mt-2">Palco principal das pescarias noturnas, captura de Papa-Terra, Coró, Xarelete, episódios em família ("Elas Também Pescam") e o alerta do peixe Beatriz[cite: 1, 2].</p>
+          </div>
+          <div class="glass-card p-6 rounded-2xl border-t-4 border-cyan-400">
+            <span class="text-xs font-extrabold uppercase text-cyan-400">Litoral Norte • PE</span>
+            <h3 class="text-lg font-bold text-white mt-1">Praia de Pau Amarelo - PE</h3>
+            <p class="text-sm text-slate-300 mt-2">Pescaria entre amigos na arrebentação, com peixes brutos fisgados e muita resenha à beira-mar[cite: 2].</p>
+          </div>
+          <div class="glass-card p-6 rounded-2xl border-t-4 border-emerald-400">
+            <span class="text-xs font-extrabold uppercase text-emerald-400">Tradição • PE</span>
+            <h3 class="text-lg font-bold text-white mt-1">Olinda - Pernambuco</h3>
+            <p class="text-sm text-slate-300 mt-2">O berço das receitas tradicionais, catada de caranguejo nos mangues e registros do dia a dia[cite: 1].</p>
+          </div>
+          <div class="glass-card p-6 rounded-2xl border-t-4 border-red-500">
+            <span class="text-xs font-extrabold uppercase text-red-400">Viagem Internacional • Europa</span>
+            <h3 class="text-lg font-bold text-white mt-1">Braga — Portugal (Comboio)</h3>
+            <p class="text-sm text-slate-300 mt-2">Registro especial da viagem de trem (comboio português) rumo à histórica cidade de Braga, eternizado nas postagens do canal[cite: 3].</p>
+          </div>
+        </div>
+
+        <h3 class="text-xl font-extrabold text-amber-400 mb-6">🎙️ Bastidores e Histórias dos Vídeos</h3>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-slate-900/90 border border-red-500/30 p-6 rounded-2xl">
+            <span class="px-2 py-0.5 bg-red-600/20 text-red-400 text-xs font-bold rounded">⚠️ Alerta de Segurança</span>
+            <h4 class="text-white font-bold text-base mt-3">O Perigo Real do Peixe Beatriz (Niquim)</h4>
+            <p class="text-sm text-slate-300 mt-2">Explicado detalhadamente nos vídeos: o peixe fica enterrado na lama e seus espinhos injetam toxina dolorosa. Juarez ensina como tratar com água quente.</p>
+          </div>
+          <div class="bg-slate-900/90 border border-cyan-500/30 p-6 rounded-2xl">
+            <span class="px-2 py-0.5 bg-cyan-600/20 text-cyan-300 text-xs font-bold rounded">🎣 Momento Épico</span>
+            <h4 class="text-white font-bold text-base mt-3">"Peixe Bruto Quebrou o Descanso!"</h4>
+            <p class="text-sm text-slate-300 mt-2">A fisgada foi tão forte na praia de Itamaracá que estourou o suporte de ferro da vara e quase puxou todo o conjunto para o mar[cite: 1].</p>
+          </div>
+          <div class="bg-slate-900/90 border border-emerald-500/30 p-6 rounded-2xl">
+            <span class="px-2 py-0.5 bg-emerald-600/20 text-emerald-300 text-xs font-bold rounded">👨‍👩‍👧‍👦 União & Lazer</span>
+            <h4 class="text-white font-bold text-base mt-3">Pescaria em Família e Amigos</h4>
+            <p class="text-sm text-slate-300 mt-2">O diferencial do canal é a alegria contagiante, unindo parentes e amigos na beira da praia e na cozinha após a pescaria.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3: FERRAMENTAS INTERATIVAS -->
+    <section id="ferramentas" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-cyan-400 font-bold text-sm uppercase tracking-widest">Utilidade para Pescadores</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">Ferramentas Interativas do Portal</h2>
+        <p class="text-slate-400 mt-3">Monte sua traia de pesca ideal e compartilhe o site com um clique nos grupos de WhatsApp.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8">
+        <div class="glass-card p-6 sm:p-8 rounded-2xl">
+          <h3 class="text-xl font-black text-white flex items-center gap-2">⚙️ Montador Inteligente de Equipamento</h3>
+          <p class="text-xs text-slate-400 mt-1 mb-5">Escolha o tipo de pescaria para ver a traia recomendada:</p>
+
+          <div class="space-y-4">
+            <div>
+              <label class="block text-xs font-bold uppercase text-cyan-300 mb-1">Ambiente / Alvo:</label>
+              <select id="calc-ambiente" onchange="calcularTraia()" class="w-full bg-slate-900 border border-cyan-500/30 rounded-xl p-3 text-sm text-white focus:outline-none focus:border-cyan-400">
+                <option value="praia">Praia / Arrebentação (Papa-Terra, Coró, Pampo - Itamaracá/Pau Amarelo)</option>
+                <option value="mangue">Mangue / Estuário (Robalo, Carapeba, Camurim)</option>
+                <option value="noturna">Pescaria Noturna na Praia (Xaréu, Robalo, Espada)</option>
+                <option value="embarcado">Embarcado Costeiro / Canais (Cioba, Guaiuba, Cavala)</option>
+              </select>
+            </div>
+            <div id="resultado-traia" class="bg-slate-950/80 border border-amber-500/30 rounded-xl p-4 space-y-2 text-sm"></div>
+          </div>
+        </div>
+
+        <div class="glass-card p-6 sm:p-8 rounded-2xl flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-black text-white flex items-center gap-2">📢 Divulgar o Site & Canal</h3>
+            <p class="text-xs text-slate-400 mt-1 mb-5">Envie o convite pronto para seus amigos e grupos:</p>
+
+            <div class="bg-slate-950/80 border border-white/10 rounded-xl p-4 text-xs text-slate-300 leading-relaxed mb-4" id="texto-divulgacao">
+              🎣 Conheça o Portal Oficial do canal *Conversa de Pescador com Juarez Ribeiro* (816 inscritos)! Vídeos em Itamaracá, Pau Amarelo, Olinda e Portugal, guia completo de peixes venenosos e comestíveis, receitas e muito mais: https://www.youtube.com/channel/UCskD-SwKij7DY4oorlTcGvQ
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <button onclick="shareSiteWhatsApp()" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm transition flex items-center justify-center gap-2">
+              📲 Enviar no WhatsApp
+            </button>
+            <button onclick="copiarTextoDivulgacao()" id="btn-copiar" class="py-3 px-4 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white font-bold text-sm transition flex items-center justify-center gap-2">
+              📋 Copiar Convite
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 4: ENCICLOPÉDIA GIGANTE DE PEIXES -->
+    <section id="peixes" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-cyan-400 font-bold text-sm uppercase tracking-widest">Guia Definitivo do Mar</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">Enciclopédia de Peixes: Comestíveis, Venenosos e Proibidos</h2>
+        <p class="text-slate-400 mt-3">Tudo o que você precisa saber sobre as espécies encontradas na costa brasileira e nos vídeos do canal.</p>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-3 mb-10">
+        <button onclick="filterFish('todos', this)" class="fish-filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-cyan-500 text-slate-950 transition">Todos os Peixes</button>
+        <button onclick="filterFish('comestivel', this)" class="fish-filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-slate-800 text-slate-200 hover:bg-emerald-600 transition">✅ Bons para Consumo & Saúde</button>
+        <button onclick="filterFish('venenoso', this)" class="fish-filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-slate-800 text-slate-200 hover:bg-red-600 transition">☠️ Venenosos & Perigosos</button>
+        <button onclick="filterFish('proibido', this)" class="fish-filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-slate-800 text-slate-200 hover:bg-amber-600 transition">🚫 Proibidos / Defeso / Risco</button>
+      </div>
+
+      <div id="fish-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- 1. Robalo -->
+        <div class="fish-card glass-card rounded-2xl overflow-hidden flex flex-col" data-category="comestivel">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1534043464124-3be32fe000c9?auto=format&fit=crop&w=800&q=80" alt="Robalo" class="w-full h-full object-cover">
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-500 text-slate-950">✅ Excelente Consumo</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-white">Robalo (Flecha / Peva)</h3>
+              <p class="text-xs text-cyan-400 font-semibold mt-0.5">Profundidade: 1m a 25m (Mangues e praias)</p>
+              <p class="text-sm text-slate-300 mt-3">Carne branca, nobre, firme e sem espinhas intramusculares. O predador mais visado nos estuários nordestinos.</p>
+              <p class="text-sm text-emerald-300 mt-2"><strong>Benefícios:</strong> Proteína magra de altíssima qualidade, rico em Ômega-3 e selênio.</p>
+            </div>
+            <div class="pt-3 border-t border-white/10 text-xs text-slate-400">Respeitar período de defeso e tamanho mínimo.</div>
+          </div>
+        </div>
+
+        <!-- 2. Peixe Beatriz / Niquim -->
+        <div class="fish-card glass-card rounded-2xl overflow-hidden flex flex-col border-red-500/40" data-category="venenoso">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1544551763-77ef2d0cfc6c?auto=format&fit=crop&w=800&q=80" alt="Peixe Beatriz Niquim" class="w-full h-full object-cover">
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-extrabold bg-red-600 text-white">☠️ VENENOSO - ALERTA</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-white">Peixe Beatriz / Niquim (Peixe-Sapo)</h3>
+              <p class="text-xs text-red-400 font-semibold mt-0.5">Profundidade: 0,5m a 30m (Enterrado na areia/lama)</p>
+              <p class="text-sm text-slate-300 mt-3">Destaque de alerta nos vídeos do canal. Possui espinhos dorsais e operculares ocos conectados a glândulas de toxina altamente dolorosa.</p>
+              <p class="text-sm text-red-300 mt-2"><strong>Sintomas & Socorro:</strong> Dor insuportável e inchaço. Mergulhar em água quente (45°C) neutraliza a proteína do veneno; procure médico imediatamente.</p>
+            </div>
+            <div class="pt-3 border-t border-white/10 text-xs text-amber-300">Nunca manuseie sem luva grossa ou alicate de contenção.</div>
+          </div>
+        </div>
+
+        <!-- 3. Baiacu -->
+        <div class="fish-card glass-card rounded-2xl overflow-hidden flex flex-col border-red-500/40" data-category="venenoso">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=800&q=80" alt="Baiacu" class="w-full h-full object-cover">
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-extrabold bg-red-600 text-white">☠️ TOXINA LETAL</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-white">Baiacu (Arara / Espinho)</h3>
+              <p class="text-xs text-red-400 font-semibold mt-0.5">Profundidade: 1m a 40m</p>
+              <p class="text-sm text-slate-300 mt-3">Contém tetrodotoxina nas vísceras, pele e fígado — veneno mortal sem antídoto. Inchar o corpo é seu mecanismo de defesa.</p>
+              <p class="text-sm text-red-300 mt-2"><strong>Perigo:</strong> Paralisia muscular e respiratória se consumido sem preparo especializado por mestres sushimen.</p>
+            </div>
+            <div class="pt-3 border-t border-white/10 text-xs text-slate-400">Solte imediatamente ao pescar na praia.</div>
+          </div>
+        </div>
+
+        <!-- 4. Papa-Terra & Coró -->
+        <div class="fish-card glass-card rounded-2xl overflow-hidden flex flex-col" data-category="comestivel">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=800&q=80" alt="Papa-Terra e Coró" class="w-full h-full object-cover">
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-500 text-slate-950">✅ Rei da Praia</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-white">Papa-Terra (Betara) & Coró</h3>
+              <p class="text-xs text-cyan-400 font-semibold mt-0.5">Profundidade: 0,5m a 10m (Arrebentação)</p>
+              <p class="text-sm text-slate-300 mt-3">Estrelas das pescarias em Itamaracá e Pau Amarelo. Habitam canais de areia e mordem com muita vontade.</p>
+              <p class="text-sm text-emerald-300 mt-2"><strong>Benefícios:</strong> Carne saborosa, rica em cálcio, fósforo e proteínas de fácil digestão.</p>
+            </div>
+            <div class="pt-3 border-t border-white/10 text-xs text-slate-400">O Coró tem espinhos dorsais; cuidado ao segurar.</div>
+          </div>
+        </div>
+
+        <!-- 5. Bagre Marinho -->
+        <div class="fish-card glass-card rounded-2xl overflow-hidden flex flex-col border-red-500/40" data-category="venenoso">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1559737558-2f5a35f4523b?auto=format&fit=crop&w=800&q=80" alt="Bagre" class="w-full h-full object-cover">
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-extrabold bg-red-600 text-white">☠️ Espinho Venenoso</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-white">Bagre Marinho (Urumbeba)</h3>
+              <p class="text-xs text-red-400 font-semibold mt-0.5">Profundidade: 1m a 20m (Fundo de lama/areia)</p>
+              <p class="text-sm text-slate-350 mt-3">Possui ferrões serrilhados nas nadadeiras peitorais e dorsal com peçonha dolorosa. Embora sua carne seja limpa e comestível, o risco de furada ao tirar do anzol é alto.</p>
+              <p class="text-sm text-red-300 mt-2"><strong>Recomendação:</strong> Cuidado redobrado à noite na praia.</p>
+            </div>
+            <div class="pt-3 border-t border-white/10 text-xs text-slate-400">Use alicate longo e tesoura para cortar os ferrões se necessário.</div>
+          </div>
+        </div>
+
+        <!-- 6. Cavala, Serra & Dourado -->
+        <div class="fish-card glass-card rounded-2xl overflow-hidden flex flex-col" data-category="comestivel">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1559737558-2f5a35f4523b?auto=format&fit=crop&w=800&q=80" alt="Cavala e Dourado" class="w-full h-full object-cover">
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-500 text-slate-950">✅ Rico em Ômega-3</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-white">Cavala, Serra & Dourado-do-Mar</h3>
+              <p class="text-xs text-cyan-400 font-semibold mt-0.5">Profundidade: 10m a 80m (Águas abertas)</p>
+              <p class="text-sm text-slate-300 mt-3">Predadores pelágicos velozes. Proporcionam brigas espetaculares e postas excelentes para moquecas e grelhados.</p>
+              <p class="text-sm text-emerald-300 mt-2"><strong>Benefícios:</strong> Altíssima concentração de Ômega-3 (EPA/DHA) e vitamina D.</p>
+            </div>
+            <div class="pt-3 border-t border-white/10 text-xs text-slate-400">Sangrar logo após a pesca garante sabor superior.</div>
+          </div>
+        </div>
+
+        <!-- 7. Raia -->
+        <div class="fish-card glass-card rounded-2xl overflow-hidden flex flex-col border-red-500/40" data-category="venenoso">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1544551763-77ef2d0cfc6c?auto=format&fit=crop&w=800&q=80" alt="Raia" class="w-full h-full object-cover">
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-extrabold bg-red-600 text-white">☠️ Ferrão Venenoso</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-white">Arraia / Raia Marinha</h3>
+              <p class="text-xs text-red-400 font-semibold mt-0.5">Profundidade: 0,5m a 40m (Fundo arenoso raso)</p>
+              <p class="text-sm text-slate-300 mt-3">Costumam ficar semi-enterradas na beira da praia. Possuem um ferrão caudal serrilhado com muco venenoso capaz de causar lesões profundas.</p>
+              <p class="text-sm text-red-300 mt-2"><strong>Dica de segurança ("Passo do Caranguejo"):</strong> Ao caminhar na água da praia, arraste os pés na areia em vez de dar passos firmes para afugentá-las.</p>
+            </div>
+            <div class="pt-3 border-t border-white/10 text-xs text-slate-400">Espécie exigente de cautela máxima no raso.</div>
+          </div>
+        </div>
+
+        <!-- 8. Cioba & Guaiuba -->
+        <div class="fish-card glass-card rounded-2xl overflow-hidden flex flex-col" data-category="comestivel">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=800&q=80" alt="Cioba e Guaiuba" class="w-full h-full object-cover">
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-500 text-slate-950">✅ Carne Nobre</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-white">Cioba, Guaiuba & Vermelho</h3>
+              <p class="text-xs text-cyan-400 font-semibold mt-0.5">Profundidade: 15m a 70m (Recifes e parcéis)</p>
+              <p class="text-sm text-slate-300 mt-3">Pargo de recife com coloração avermelhada espetacular. Carne macia, suculenta e muito valorizada na culinária litorânea.</p>
+              <p class="text-sm text-emerald-300 mt-2"><strong>Benefícios:</strong> Proteínas nobres e minerais essenciais.</p>
+            </div>
+            <div class="pt-3 border-t border-white/10 text-xs text-slate-400">Excelente assado inteiro ou em postas.</div>
+          </div>
+        </div>
+
+        <!-- 9. Mero & Budião -->
+        <div class="fish-card glass-card rounded-2xl overflow-hidden flex flex-col border-amber-500/40" data-category="proibido">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1560275619-4662e36fa65c?auto=format&fit=crop&w=800&q=80" alt="Mero Protegido" class="w-full h-full object-cover">
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-extrabold bg-amber-500 text-slate-950">🚫 Proibido por Lei</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-white">Mero, Budião-Azul & Tubarões Lixeiros</h3>
+              <p class="text-xs text-amber-400 font-semibold mt-0.5">Profundidade: 5m a 100m (Recifes protegidos)</p>
+              <p class="text-sm text-slate-300 mt-3">O <strong>Mero</strong> ("Senhor das Pedras") e os <strong>Budiões</strong> herbívoros têm pesca proibida por lei federal por risco de extinção e importância ecológica para os recifes de corais.</p>
+              <p class="text-sm text-amber-300 mt-2"><strong>Consequência:</strong> Crime ambiental passível de apreensão de equipamentos, multa pesada e prisão.</p>
+            </div>
+            <div class="pt-3 border-t border-white/10 text-xs text-slate-400">Pratique sempre o Pesque e Solte imediato.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 5: PROFUNDEZAS DO MAR, PEIXES VISTOS, NÃO VISTOS E DIFERENTES -->
+    <section id="profundezas" class="py-20 bg-[#041222] border-y border-cyan-500/15 reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="text-cyan-400 font-bold text-sm uppercase tracking-widest">Do Raso à Fossa das Marianas</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">Os Mistérios do Oceano: Peixes Vistos, Não Vistos e Criaturas Diferentes</h2>
+          <p class="text-slate-400 mt-3">Uma jornada completa pelas camadas da Terra coberta de água, revelando o que a ciência já registrou e o que permanece oculto no escuro absoluto.</p>
+        </div>
+
+        <div class="space-y-6">
+          <div class="glass-card p-6 sm:p-8 rounded-2xl border-l-8 border-cyan-400">
+            <h3 class="text-xl sm:text-2xl font-black text-cyan-300 mb-2">1. Zona Epipelágica (0m a 200m) — A Zona da Luz Solar</h3>
+            <p class="text-slate-300 text-sm leading-relaxed mb-3">
+              Camada iluminada onde ocorre a fotossíntese. Abriga corais, robalos, papa-terras, xaréus, cavalas, atuns, tubarões-tigre e tartarugas. Mais de 90% das espécies conhecidas vivem aqui.
+            </p>
+          </div>
+
+          <div class="glass-card p-6 sm:p-8 rounded-2xl border-l-8 border-blue-500">
+            <h3 class="text-xl sm:text-2xl font-black text-blue-300 mb-2">2. Zona Mesopelágica (200m a 1.000m) — A Zona do Crepúsculo (Penumbra)</h3>
+            <p class="text-slate-300 text-sm leading-relaxed mb-3">
+              Luz extremamente fraca e azulada. Reino de peixes com adaptações bizarras: olhos tubulares gigantes e capacidade de produzir bioluminescência (como o Peixe-Lanterna e a Lula-Vampira-do-Inferno).
+            </p>
+          </div>
+
+          <div class="glass-card p-6 sm:p-8 rounded-2xl border-l-8 border-indigo-600">
+            <h3 class="text-xl sm:text-2xl font-black text-indigo-300 mb-2">3. Zona Batipelágica (1.000m a 4.000m) — A Meia-Noite Abissal</h3>
+            <p class="text-slate-300 text-sm leading-relaxed mb-3">
+              Escuridão absoluta, água gelada (~4°C) e pressão esmagadora. Animais flutuam ou ficam à esprecha com mandíbulas descomunais (como o Peixe-Diabo-Negro e a Enguia-Pelicano).
+            </p>
+          </div>
+
+          <div class="glass-card p-6 sm:p-8 rounded-2xl border-l-8 border-purple-700">
+            <h3 class="text-xl sm:text-2xl font-black text-purple-300 mb-2">4. Zonas Abissopelágica & Hadal (4.000m a 11.000m) — O Abismo Profundo e Fossas</h3>
+            <p class="text-slate-300 text-sm leading-relaxed mb-3">
+              Pressão superior a mil atmosferas. Lar do Peixe-Caracol-das-Marianas (registrado a mais de 8.000m) e fontes hidrotermais vulcânicas a 400°C.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-12 grid md:grid-cols-2 gap-6">
+          <div class="glass-card p-6 rounded-2xl border border-cyan-500/30">
+            <h4 class="text-white font-bold text-lg mb-2 flex items-center gap-2">🔍 Criaturas Diferentes Já Vistas por Submersíveis</h4>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Robôs subaquáticos modernos registraram o <strong>Tubarão-Duende</strong>, o <strong>Peixe-Gota</strong> e o <strong>Polvo Dumbo</strong>, que nada usando nadadeiras parecidas com orelhas.
+            </p>
+          </div>
+
+          <div class="glass-card p-6 rounded-2xl border border-amber-500/30">
+            <h4 class="text-white font-bold text-lg mb-2 flex items-center gap-2">❓ O Que Nunca Foi Visto (Os Mistérios Ocultos)</h4>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Cerca de 80% dos oceanos continuam inexplorados. Biólogos estimam que existam milhões de espécies desconhecidas de lulas e peixes abissais nas fossas que nunca refletiram a luz do sol.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 6: RECEITAS -->
+    <section id="gastronomia" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-amber-400 font-bold text-sm uppercase tracking-widest">Cozinha do Pescador</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">Receitas Reais: Caranguejo de Olinda, Lagosta, Camarão & Peixada</h2>
+        <p class="text-slate-400 mt-3">Os pratos tradicionais preparados com o sabor do litoral nordestino.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="glass-card rounded-2xl overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1559737558-2f5a35f4523b?auto=format&fit=crop&w=900&q=80" alt="Caranguejo" class="w-full h-52 object-cover">
+          <div class="p-6 space-y-3">
+            <span class="px-3 py-1 bg-amber-500/20 text-amber-300 text-xs font-bold rounded-full">🦀 Olinda - PE</span>
+            <h3 class="text-xl font-bold text-white">Caranguejo no Leite de Coco e Coentro</h3>
+            <p class="text-sm text-slate-300">Cozido tradicional com leite de coco fresco, tomates, cebola, pimentão, alho e bastante coentro. O famoso toque de Olinda!</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1553659971-f01207815844?auto=format&fit=crop&w=900&q=80" alt="Lagosta" class="w-full h-52 object-cover">
+          <div class="p-6 space-y-3">
+            <span class="px-3 py-1 bg-cyan-500/20 text-cyan-300 text-xs font-bold rounded-full">🦞 Sofisticação do Mar</span>
+            <h3 class="text-xl font-bold text-white">Lagosta Grelhada na Manteiga de Alho</h3>
+            <p class="text-sm text-slate-300">Caudas abertas ao meio, grelhadas com manteiga de garrafa, alho picado dourado, limão siciliano e salsinha fresca.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=900&q=80" alt="Camarão" class="w-full h-52 object-cover">
+          <div class="p-6 space-y-3">
+            <span class="px-3 py-1 bg-orange-500/20 text-orange-300 text-xs font-bold rounded-full">🦐 Petisco de Praia</span>
+            <h3 class="text-xl font-bold text-white">Camarão Crocante no Azeite e Alho</h3>
+            <p class="text-sm text-slate-300">Camarões grandes temperados, selados rapidamente em fogo alto com azeite extravirgem, alho laminado e páprica defumada.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=900&q=80" alt="Peixada" class="w-full h-52 object-cover">
+          <div class="p-6 space-y-3">
+            <span class="px-3 py-1 bg-emerald-500/20 text-emerald-300 text-xs font-bold rounded-full">🐟 Tradição Nordestina</span>
+            <h3 class="text-xl font-bold text-white">Peixada Pernambucana com Pirão</h3>
+            <p class="text-sm text-slate-300">Postas de robalo ou cavala cozidas com batata, cenoura, leite de coco e ovos, acompanhadas de um pirão quentinho feito com o caldo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 7: MANUAL DO CRIADOR NO YOUTUBE -->
+    <section id="guia-criador" class="py-20 bg-gradient-to-b from-[#071c36] to-[#030b17] border-t-2 border-amber-500/40 reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="px-4 py-1.5 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-extrabold uppercase tracking-widest">
+            🎬 Academia do Criador — Crescimento no YouTube
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-black text-white mt-3">Como Gravar, Editar e Viralizar Vídeos de Pesca</h2>
+          <p class="text-slate-300 mt-3">Estratégias testadas para o canal <strong>Conversa de Pescador</strong> ganhar muitos inscritos, likes e visualizações.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="glass-card p-6 rounded-2xl border-t-4 border-cyan-400">
+            <span class="text-2xl">📱</span>
+            <h3 class="text-lg font-extrabold text-white mt-2">1. Gravação na Praia</h3>
+            <p class="text-sm text-slate-300 mt-2">Use horizontal (16:9) para vídeos longos e vertical (9:16) para Shorts. Proteja o microfone do vento com espuma e mantenha a lente limpa da maresia.</p>
+          </div>
+          <div class="glass-card p-6 rounded-2xl border-t-4 border-amber-400">
+            <span class="text-2xl">⏱️</span>
+            <h3 class="text-lg font-extrabold text-white mt-2">2. Gancho nos Primeiros 15 Segundos</h3>
+            <p class="text-sm text-slate-300 mt-2">Mostre a fisgada, a vara envergando ou o peixe pulando logo no início do vídeo antes da introdução para reter a audiência.</p>
+          </div>
+          <div class="glass-card p-6 rounded-2xl border-t-4 border-red-500">
+            <span class="text-2xl">🖼️</span>
+            <h3 class="text-lg font-extrabold text-white mt-2">3. Capas & Títulos Magnéticos</h3>
+            <p class="text-sm text-slate-300 mt-2">Use fotos suas com expressão animada segurando o peixe. Coloque até 3 palavras grandes na capa e cite a localização (ex: Itamaracá).</p>
+          </div>
+          <div class="glass-card p-6 rounded-2xl border-t-4 border-emerald-400">
+            <span class="text-2xl">⚡</span>
+            <h3 class="text-lg font-extrabold text-white mt-2">4. Explosão com Shorts</h3>
+            <p class="text-sm text-slate-300 mt-2">Recorte os momentos mais emocionantes das pescarias em vídeos verticais curtos e linke-os diretamente aos vídeos longos no YouTube Studio.</p>
+          </div>
+          <div class="glass-card p-6 rounded-2xl border-t-4 border-purple-400">
+            <span class="text-2xl">💬</span>
+            <h3 class="text-lg font-extrabold text-white mt-2">5. Interação & Comentários</h3>
+            <p class="text-sm text-slate-300 mt-2">Faça perguntas diretas no vídeo (ex: "Qual o maior peixe que vocês já pegaram?") e responda rapidamente nos primeiros minutos.</p>
+          </div>
+          <div class="glass-card p-6 rounded-2xl border-t-4 border-teal-400">
+            <span class="text-2xl">✅</span>
+            <h3 class="text-lg font-extrabold text-white mt-2">6. Otimização de SEO</h3>
+            <p class="text-sm text-slate-300 mt-2">Adicione descrições completas com locais, iscas usadas e o link deste site oficial fixado no topo dos comentários.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="bg-[#01050c] border-t border-cyan-500/20 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <img src="juarez.jpg" onerror="this.src='https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=200&q=80'" alt="Juarez" class="w-12 h-12 rounded-full object-cover border border-cyan-400">
+        <div>
+          <p class="font-display font-bold text-white">Conversa de Pescador — Juarez Ribeiro</p>
+          <p class="text-xs text-slate-400">816 Inscritos • 111 Vídeos • Olinda & Itamaracá - PE • Portugal</p>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center gap-3">
+        <button onclick="shareSiteWhatsApp()" class="px-4 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition">
+          Compartilhar no WhatsApp
+        </button>
+        <a href="https://www.youtube.com/channel/UCskD-SwKij7DY4oorlTcGvQ" target="_blank" rel="noopener noreferrer"
+           class="px-5 py-2.5 rounded-full bg-red-600 hover:bg-red-500 text-white text-xs font-bold transition">
+          Abrir Canal no YouTube ↗
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
