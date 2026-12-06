@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conversa de Pescador | Juarez Ribeiro - Portal Oficial de Culinária, Pesca & Náutica Masterclass</title>
+  <meta name="description" content="Portal oficial masterclass do canal Conversa de Pescador com Juarez Ribeiro. 816 inscritos, 111 vídeos e mais de 110 mil visualizações. O maior e mais completo portal de pesca, culinária costeira, tábua de marés e nós náuticos do Brasil." />
+  <meta name="author" content="Gabriel Arthur Cabral Ribeiro - Desenvolvedor Masterclass Sênior" />
+  <meta name="keywords" content="Pesca, Juarez Ribeiro, Conversa de Pescador, Olinda, Itamaracá, Receitas, Camarão, Peixe, YouTube, Náutica, Marés" />
+  
+  <!-- ================================================================= -->
+  <!-- CARREGAMENTO DE FRAMEWORKS E BIBLIOTECAS EXTERNAS (TAILWIND CSS)  -->
+  <!-- ================================================================= -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- ================================================================= -->
+  <!-- GOOGLE FONTS (MONTSERRAT & PLUS JAKARTA SANS)                   -->
+  <!-- ================================================================= -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- ================================================================= -->
+  <!-- FOLHA DE ESTILOS PRINCIPAL (STYLE.CSS)                           -->
+  <!-- ================================================================= -->
+  <link rel="stylesheet" href="style.css">
+
+  <style id="portal-enhancements"> :root { --portal-cyan: #42e8f5; --portal-blue: #0b6f9e; --portal-gold: #f6b94b; --portal-panel: rgba(7, 24, 43, .88); --portal-line: rgba(76, 220, 244, .22); --portal-shadow: 0 24px 70px rgba(0, 0, 0, .34); --portal-radius: 24px; } html { scroll-padding-top: 96px; } body { overflow-x: hidden; } body.portal-focus-mode { --portal-panel: rgba(2, 12, 25, .97); } body.portal-focus-mode .portal-extra { filter: saturate(.82); }
+    .portal-extra { position: relative; isolation: isolate; }
+    .portal-section-heading { max-width: 850px; margin-inline: auto; text-align: center; }
+    .portal-eyebrow { color: var(--portal-cyan); font-size: .72rem; font-weight: 900; letter-spacing: .19em; text-transform: uppercase; }
+    .portal-title { color: #fff; font-size: clamp(1.8rem, 4vw, 3rem); font-weight: 950; line-height: 1.08; margin-top: .8rem; }
+    .portal-lead { color: #a8bacd; line-height: 1.8; margin-top: 1rem; }
+    .portal-panel { background: linear-gradient(145deg, rgba(10, 35, 58, .92), rgba(2, 10, 22, .96)); border: 1px solid var(--portal-line); border-radius: var(--portal-radius); box-shadow: var(--portal-shadow); }
+    .portal-card { background: var(--portal-panel); border: 1px solid rgba(148, 190, 220, .13); border-radius: 20px; transition: transform .28s ease, border-color .28s ease, box-shadow .28s ease; }
+    .portal-card:hover { transform: translateY(-6px); border-color: rgba(66, 232, 245, .55); box-shadow: 0 18px 45px rgba(0, 0, 0, .25); }
+    .portal-card-icon { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 17px; background: rgba(34, 211, 238, .12); font-size: 1.55rem; }
+    .portal-field { width: 100%; border: 1px solid rgba(125, 190, 220, .25); background: rgba(1, 9, 20, .8); color: #f8fafc; border-radius: 13px; padding: .85rem 1rem; outline: none; transition: border .2s ease, box-shadow .2s ease; }
+    .portal-field:focus { border-color: var(--portal-cyan); box-shadow: 0 0 0 3px rgba(66, 232, 245, .13); }
+    .portal-field::placeholder { color: #71869d; }
+    .portal-button { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; border: 1px solid rgba(66, 232, 245, .32); border-radius: 13px; padding: .8rem 1.1rem; color: #e9fbff; font-weight: 800; background: linear-gradient(120deg, rgba(8, 145, 178, .35), rgba(14, 116, 144, .15)); transition: filter .2s ease, transform .2s ease; }
+    .portal-button:hover { filter: brightness(1.2); }
+    .portal-button-gold { color: #1b1204; background: linear-gradient(120deg, #ffd16b, #f59e0b); border-color: #fbbf24; }
+    .portal-button-muted { background: rgba(51, 65, 85, .55); border-color: rgba(148, 163, 184, .22); }
+    .portal-chip { display: inline-flex; align-items: center; gap: .4rem; border: 1px solid rgba(66, 232, 245, .22); background: rgba(8, 145, 178, .1); color: #a5f3fc; padding: .35rem .7rem; border-radius: 999px; font-size: .72rem; font-weight: 800; }
+    .portal-stat { padding: 1.1rem; border-radius: 18px; border: 1px solid rgba(255,255,255,.08); background: rgba(3, 12, 26, .68); }
+    .portal-stat strong { display: block; color: #fff; font-size: 1.65rem; font-weight: 950; }
+    .portal-stat span { color: #8ea8bd; font-size: .7rem; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; }
+    .portal-progress-track { height: 8px; border-radius: 99px; background: rgba(148, 163, 184, .17); overflow: hidden; }
+    .portal-progress-fill { height: 100%; width: 0; border-radius: inherit; background: linear-gradient(90deg, #06b6d4, #fbbf24); transition: width .3s ease; }
+    .portal-check-row { display: flex; align-items: flex-start; gap: .7rem; padding: .75rem; border-radius: 13px; background: rgba(2, 12, 25, .52); color: #d9e6f2; }
+    .portal-check-row input { margin-top: .25rem; accent-color: #06b6d4; width: 17px; height: 17px; flex: 0 0 auto; }
+    .portal-check-row:has(input:checked) span { color: #7dd3fc; text-decoration: line-through; opacity: .75; }
+    .portal-toast { position: fixed; z-index: 100; left: 50%; bottom: 28px; transform: translate(-50%, 24px); opacity: 0; pointer-events: none; padding: .85rem 1.15rem; border: 1px solid rgba(103, 232, 249, .35); border-radius: 14px; background: rgba(2, 14, 29, .96); color: #e6fbff; box-shadow: var(--portal-shadow); transition: opacity .25s ease, transform .25s ease; max-width: min(92vw, 520px); text-align: center; }
+    .portal-toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
+    .portal-top-progress { position: fixed; z-index: 90; top: 0; left: 0; height: 3px; width: 0; background: linear-gradient(90deg, #22d3ee, #fbbf24); box-shadow: 0 0 12px rgba(34, 211, 238, .7); }
+    .portal-floating-tools { position: fixed; z-index: 60; right: 18px; bottom: 22px; display: grid; gap: 9px; }
+    .portal-float-btn { width: 46px; height: 46px; display: grid; place-items: center; border-radius: 50%; color: white; background: rgba(6, 35, 58, .94); border: 1px solid rgba(103, 232, 249, .4); box-shadow: 0 8px 24px rgba(0,0,0,.3); font-size: 1.05rem; }
+    .portal-float-btn:hover { background: #0e7490; }
+    .portal-search-results { display: grid; gap: .55rem; max-height: 48vh; overflow: auto; }
+    .portal-search-result { display: block; padding: .8rem 1rem; border: 1px solid rgba(148, 190, 220, .15); border-radius: 12px; color: #dff7ff; background: rgba(2, 12, 25, .7); }
+    .portal-search-result:hover { border-color: var(--portal-cyan); }
+    .portal-result-empty { color: #9fb2c5; padding: 1rem; text-align: center; }
+    .portal-modal-backdrop { position: fixed; inset: 0; z-index: 95; display: none; align-items: center; justify-content: center; padding: 1rem; background: rgba(0,0,0,.78); backdrop-filter: blur(10px); }
+    .portal-modal-backdrop.is-open { display: flex; animation: portalFade .2s ease both; }
+    .portal-modal-card { width: min(100%, 680px); max-height: 88vh; overflow: auto; padding: clamp(1.2rem, 3vw, 2rem); border: 1px solid rgba(66,232,245,.35); border-radius: 24px; background: #06182c; box-shadow: 0 30px 100px rgba(0,0,0,.55); animation: portalRise .3s ease both; }
+    .portal-divider { height: 1px; background: linear-gradient(90deg, transparent, rgba(66,232,245,.3), transparent); margin-block: 1.5rem; }
+    .portal-tip-number { color: #fbbf24; font-size: .7rem; font-weight: 950; letter-spacing: .12em; }
+    .portal-tip-card h3 { color: #fff; font-size: 1.05rem; font-weight: 900; margin-top: .35rem; }
+    .portal-tip-card p { color: #a9bbcc; font-size: .88rem; line-height: 1.7; margin-top: .55rem; }
+    .portal-empty-state { border: 1px dashed rgba(103,232,249,.3); border-radius: 18px; padding: 2rem; text-align: center; color: #9fb2c5; }
+    .portal-favorite.active { color: #fbbf24; border-color: rgba(251,191,36,.55); background: rgba(245,158,11,.13); }
+    .portal-ripple { position: absolute; border-radius: 50%; pointer-events: none; background: rgba(255,255,255,.42); transform: scale(0); animation: portalRipple .62s ease-out forwards; }
+    .portal-click-pop { animation: portalClickPop .42s cubic-bezier(.2,.8,.2,1); }
+    .portal-click-glow { animation: portalClickGlow .55s ease; }
+    .portal-click-tilt { animation: portalClickTilt .48s ease; }
+    .portal-click-bounce { animation: portalClickBounce .5s cubic-bezier(.3,1.4,.5,1); }
+    .portal-click-shake { animation: portalClickShake .42s ease; }
+    .portal-click-flip { animation: portalClickFlip .55s ease; }
+    .portal-reveal { opacity: 0; transform: translateY(22px); transition: opacity .65s ease, transform .65s ease; }
+    .portal-reveal.is-in { opacity: 1; transform: translateY(0); }
+    .portal-tag-list { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .portal-tag { font-size: .72rem; color: #c5eefa; background: rgba(8,145,178,.13); border: 1px solid rgba(34,211,238,.17); padding: .35rem .65rem; border-radius: 999px; }
+    .portal-note { border-left: 3px solid #fbbf24; padding: .8rem 1rem; background: rgba(245,158,11,.07); color: #d9e4ee; border-radius: 0 12px 12px 0; font-size: .85rem; line-height: 1.65; }
+    .portal-grid-auto { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 1rem; }
+    .portal-weather-value { color: #fff; font-size: 1.35rem; font-weight: 950; }
+    .portal-weather-label { color: #8ea8bd; font-size: .68rem; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; }
+    .portal-timeline { border-left: 2px solid rgba(34,211,238,.35); padding-left: 1.2rem; display: grid; gap: 1rem; }
+    .portal-timeline-item { position: relative; }
+    .portal-timeline-item::before { content: ''; position: absolute; width: 10px; height: 10px; border-radius: 50%; left: -1.58rem; top: .35rem; background: #22d3ee; box-shadow: 0 0 0 4px rgba(34,211,238,.12); }
+    .portal-kbd { font-family: monospace; color: #c8f7ff; border: 1px solid rgba(148,190,220,.3); background: rgba(15,23,42,.8); padding: .12rem .4rem; border-radius: 6px; font-size: .75rem; }
+    .portal-footer-link { color: #9fb5c8; transition: color .2s ease; }
+    .portal-footer-link:hover { color: #67e8f9; }
+    @keyframes portalFade { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes portalRise { from { opacity: 0; transform: translateY(18px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    @keyframes portalRipple { to { transform: scale(3.8); opacity: 0; } }
+    @keyframes portalClickPop { 0% { transform: scale(1); } 45% { transform: scale(.91); } 100% { transform: scale(1); } }
+    @keyframes portalClickGlow { 0% { box-shadow: 0 0 0 rgba(34,211,238,0); } 50% { box-shadow: 0 0 28px rgba(34,211,238,.65); } 100% { box-shadow: 0 0 0 rgba(34,211,238,0); } }
+    @keyframes portalClickTilt { 0% { transform: rotate(0); } 35% { transform: rotate(-3deg) scale(1.04); } 70% { transform: rotate(2deg); } 100% { transform: rotate(0); } }
+    @keyframes portalClickBounce { 0%,100% { transform: translateY(0); } 35% { transform: translateY(-8px); } 65% { transform: translateY(2px); } }
+    @keyframes portalClickShake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-4px); } 50% { transform: translateX(4px); } 75% { transform: translateX(-2px); } }
+    @keyframes portalClickFlip { 0% { transform: perspective(400px) rotateY(0); } 45% { transform: perspective(400px) rotateY(12deg); } 100% { transform: perspective(400px) rotateY(0); } }
+    @media (max-width: 640px) {
+      .portal-floating-tools { right: 10px; bottom: 12px; }
+      .portal-float-btn { width: 42px; height: 42px; }
+      .portal-title { line-height: 1.13; }
+      .portal-card:hover { transform: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .portal-reveal { opacity: 1; transform: none; }
+    }
+  </style>
+
+</head>
+<body class="antialiased selection:bg-cyan-500 selection:text-slate-950 bg-[#01040a] text-slate-100">
+
+  <!-- ================================================================= -->
+  <!-- NAVEGAÇÃO FIXA CORPORATIVA MASTERCLASS EXPANDIDA                  -->
+  <!-- ================================================================= -->
+  <header class="fixed top-0 w-full z-50 bg-[#020710]/95 backdrop-blur-md border-b border-cyan-500/20 shadow-2xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      
+      <!-- Logotipo e Identidade do Canal -->
+      <a href="#inicio" class="flex items-center gap-3 shrink-0 group">
+        <div class="w-11 h-11 rounded-full bg-gradient-to-tr from-amber-500 to-cyan-400 p-0.5 shadow-lg shadow-cyan-500/20 group-hover:scale-105 transition">
+          <img src="juarez.jpg" onerror="if(!this.dataset.tried){this.dataset.tried=true;this.src='juarez.jpg.jpg';}" alt="Juarez Ribeiro" class="w-full h-full object-cover rounded-full" />
+        </div>
+        <div>
+          <span class="font-display font-extrabold text-base sm:text-lg tracking-tight text-white block leading-none">
+            CONVERSA DE <span class="text-cyan-400">PESCADOR</span>
+          </span>
+          <span class="text-[11px] text-amber-400 font-semibold tracking-wider uppercase">Juarez Ribeiro • 816 Inscritos</span>
+        </div>
+      </a>
+
+      <!-- Menu de Navegação Superior Completo -->
+      <nav class="hidden xl:flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-slate-300">
+        <a href="#videos" class="hover:text-cyan-400 transition duration-300 px-2 py-1 rounded">Vídeos</a>
+        <a href="#gastronomia" class="text-amber-400 hover:text-amber-300 transition duration-300 px-2 py-1 rounded">Receitas</a>
+        <a href="#nos-pesca" class="hover:text-cyan-400 transition duration-300 px-2 py-1 rounded">Nós Náuticos</a>
+        <a href="#radar-maritimo" class="hover:text-cyan-400 transition duration-300 px-2 py-1 rounded">Troféus</a>
+        <a href="#simulador" class="hover:text-cyan-400 transition duration-300 px-2 py-1 rounded">Simulador</a>
+        <a href="#depoimentos" class="hover:text-cyan-400 transition duration-300 px-2 py-1 rounded">Família</a>
+        <a href="#profundezas" class="hover:text-cyan-400 transition duration-300 px-2 py-1 rounded">Abismos</a>
+        <a href="#guia-criador" class="hover:text-cyan-400 transition duration-300 px-2 py-1 rounded">Manual</a>
+      </nav>
+
+      <!-- Botões de Ação Rápida com Feedback Tátil -->
+      <div class="flex items-center gap-2">
+        <button onclick="shareSiteWhatsApp()" title="Compartilhar no WhatsApp"
+                class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs px-3.5 py-2.5 rounded-full flex items-center gap-1.5 transition transform hover:scale-105 shadow-md">
+          <span>📲 Divulgar</span>
+        </button>
+        <a href="https://www.youtube.com/channel/UCskD-SwKij7DY4oorlTcGvQ?sub_confirmation=1" target="_blank" rel="noopener noreferrer"
+           class="bg-red-600 hover:bg-red-500 text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-full flex items-center gap-2 shadow-lg shadow-red-600/30 transition transform hover:scale-105">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          <span>Inscrever-se</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================================================================= -->
+  <!-- HERO SECTION MASTERCLASS DE APRESENTAÇÃO                          -->
+  <!-- ================================================================= -->
+  <section id="inicio" class="relative pt-32 pb-16 bg-gradient-to-b from-[#020617] via-[#040f22] to-[#07162e] overflow-hidden">
+    <div id="bubbles-container" class="absolute inset-0 overflow-hidden pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Coluna de Apresentação Textual -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-cyan-300 text-xs font-bold uppercase tracking-widest shadow-inner">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+            🎣 PORTAL MASTERCLASS • PESCARIAS, CULINÁRIA E NÁUTICA EM PERNAMBUCO
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-tight">
+            Portal Oficial <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-teal-200 to-amber-400">Conversa de Pescador</span>
+          </h1>
+
+          <div class="bg-slate-900/80 border border-cyan-500/30 p-5 rounded-2xl text-slate-200 text-sm sm:text-base leading-relaxed backdrop-blur-md shadow-xl">
+            <p class="font-bold text-amber-400 mb-1">📖 Descrição Oficial do Canal:</p>
+            Bem-vindo ao canal <strong>Conversa de Pescador</strong> comandado por <strong>Juarez Ribeiro</strong>. Aqui você acompanha pescarias emocionantes nas praias de Pernambuco (como a Ilha de Itamaracá, Pau Amarelo e Olinda), dicas fundamentais de segurança náutica, manuseio de espécies e momentos inesquecíveis em família e viagens internacionais (como Braga, em Portugal).
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
+            <a href="#gastronomia" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-extrabold shadow-lg transition transform hover:-translate-y-1">
+              🍲 Ver Receitas dos Vídeos
+            </a>
+            <a href="#radar-maritimo" class="px-6 py-3.5 rounded-xl bg-amber-500/20 border border-amber-400/40 text-amber-200 font-bold backdrop-blur-sm transition">
+              🏆 Mural de Troféus
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-lg mx-auto lg:mx-0">
+            <div class="bg-slate-900/60 p-3 rounded-xl border border-cyan-500/20">
+              <p class="text-2xl sm:text-3xl font-black text-cyan-400">816</p>
+              <p class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Inscritos Fiéis</p>
+            </div>
+            <div class="bg-slate-900/60 p-3 rounded-xl border border-amber-500/20">
+              <p class="text-2xl sm:text-3xl font-black text-amber-400">111</p>
+              <p class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Vídeos no Ar</p>
+            </div>
+            <div class="bg-slate-900/60 p-3 rounded-xl border border-emerald-500/20">
+              <p class="text-2xl sm:text-3xl font-black text-emerald-400">+110k</p>
+              <p class="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">Visualizações</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna da Foto de Destaque -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative group max-w-sm w-full">
+            <div class="absolute -inset-2 bg-gradient-to-r from-cyan-400 via-teal-500 to-amber-500 rounded-3xl blur-lg opacity-50 group-hover:opacity-80 transition duration-500"></div>
+            <div class="relative bg-[#06182c] border-2 border-cyan-400/40 rounded-3xl p-4 shadow-2xl">
+              <div class="relative overflow-hidden rounded-2xl aspect-[4/5] bg-slate-900">
+                <img src="juarez.jpg" onerror="if(!this.dataset.tried){this.dataset.tried=true;this.src='juarez.jpg.jpg';}" alt="Juarez Ribeiro" class="w-full h-full object-cover object-top transform group-hover:scale-105 transition duration-700" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#030b17] via-transparent to-transparent"></div>
+                <div class="absolute bottom-4 left-4 right-4">
+                  <span class="px-3 py-1 bg-amber-500 text-slate-950 font-extrabold text-xs rounded-full uppercase">Juarez Ribeiro</span>
+                  <h2 class="text-2xl font-black text-white mt-1">Conversa de Pescador</h2>
+                  <p class="text-xs text-cyan-300">Canal Oficial no YouTube</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Ondas Estilizadas -->
+    <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+      <defs>
+        <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+      </defs>
+      <g class="parallax">
+        <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(7, 25, 48, 0.5)" />
+        <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(7, 25, 48, 0.7)" />
+        <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(7, 25, 48, 0.9)" />
+        <use xlink:href="#gentle-wave" x="48" y="7" fill="#07162e" />
+      </g>
+    </svg>
+  </section>
+
+  <!-- ================================================================= -->
+  <!-- CORPO PRINCIPAL DO PORTAL                                         -->
+  <!-- ================================================================= -->
+  <main class="depth-gradient">
+
+    <!-- Seção de Vídeos Dinâmicos -->
+    <section id="videos" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <div class="inline-flex items-center gap-2 text-emerald-400 font-bold text-xs uppercase tracking-widest mb-1">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            Canal Oficial: @conversadepescador192
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-black text-white">Vídeos, Shorts & Pescarias do Canal</h2>
+          <p class="text-slate-400 mt-2 max-w-2xl">Acompanhe as aventuras em Itamaracá, Pau Amarelo, Olinda e Portugal.</p>
+        </div>
+        <a href="https://www.youtube.com/channel/UCskD-SwKij7DY4oorlTcGvQ/videos" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-red-600 hover:bg-red-500 text-white font-bold text-sm transition shadow-lg shadow-red-600/20">
+          Ver Todos no YouTube ↗
+        </a>
+      </div>
+      <div id="feed-status" class="mb-6 text-xs text-cyan-300 bg-cyan-950/40 border border-cyan-500/20 px-4 py-2.5 rounded-xl inline-block">
+        🔄 Sincronizando vídeos do canal...
+      </div>
+      <div id="youtube-videos-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- Receitas dos Vídeos -->
+    <section id="gastronomia" class="py-20 bg-[#040e1f] border-t border-amber-500/20 reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="text-amber-400 font-bold text-sm uppercase tracking-widest">Cozinha do Pescador • Vídeos Oficiais</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">As 19 Receitas dos Vídeos para Fazer em Casa</h2>
+          <p class="text-slate-400 mt-3">Ingredientes com gramaturas exatas, passo a passo igual ao canal e dicas de utensílios.</p>
+        </div>
+        <div id="recipes-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- Guia de Nós Náuticos (Nova Seção Expandida) -->
+    <section id="nos-pesca" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-cyan-400 font-bold text-sm uppercase tracking-widest">Manual Prático de Sobrevivência</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">Academia de Nós Náuticos & Arremates</h2>
+        <p class="text-slate-400 mt-3">Os nós fundamentais para garantir que o seu troféu não escape na hora da puxada.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="glass-card p-6 rounded-2xl space-y-3">
+          <h3 class="text-xl font-bold text-amber-400">1. Nó Palomar (Para Anzóis e Giradores)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Considerado o nó mais seguro e rápido para prender anzóis e snaps. Mantém até 95% da resistência nominal da linha principal.</p>
+          <p class="text-xs text-cyan-400 font-bold">Dica: Umedeça a linha com saliva antes de apertar o nó para evitar atrito e aquecimento.</p>
+        </div>
+        <div class="glass-card p-6 rounded-2xl space-y-3">
+          <h3 class="text-xl font-bold text-amber-400">2. Nó Albright (Emenda Multifilamento x Líder)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Essencial para unir a linha multifilamento fina ao líder de fluorcarbono mais grosso, passando suavemente pelos passadores da vara.</p>
+          <p class="text-xs text-cyan-400 font-bold">Dica: Dê de 10 a 12 voltas com a linha principal sobre o líder antes de fechar o arremate.</p>
+        </div>
+        <div class="glass-card p-6 rounded-2xl space-y-3">
+          <h3 class="text-xl font-bold text-amber-400">3. Nó Uni / Hangman (Para Carretilhas e Bobinas)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Perfeito para fixar a linha diretamente no carretel do molinete ou carretilha sem risco de escorregar sob forte tração.</p>
+          <p class="text-xs text-cyan-400 font-bold">Dica: Faça 6 voltas completas por dentro da alça para garantir máxima aderência ao eixo metálico.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================= -->
+    <!-- ACADEMIA DE TROFÉUS & MURAL DE CONQUISTAS DA COMUNIDADE           -->
+    <!-- ================================================================= -->
+    <section id="radar-maritimo" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="glass-card p-6 sm:p-10 rounded-3xl border-2 border-amber-400/40 shadow-2xl bg-gradient-to-br from-[#06182c]/95 via-[#030b17]/98 to-[#01050c]">
+        
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <span class="px-4 py-1.5 rounded-full bg-amber-500/20 text-amber-300 text-xs font-extrabold uppercase tracking-widest border border-amber-400/30">
+            🏆 Galeria Masterclass • Recordes da Comunidade
+          </span>
+          <h3 class="text-3xl sm:text-4xl font-black text-white mt-3">Mural de Troféus do Pescador</h3>
+          <p class="text-slate-400 text-sm mt-2">Envie ou registre as maiores capturas da sua região e veja o padrão de peso e tamanho dos troféus fisgados pelos inscritos do canal.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          
+          <!-- Coluna Esquerda: Estatísticas e Destaque do Canal -->
+          <div class="lg:col-span-5 bg-gradient-to-b from-slate-950/90 to-[#030b17] p-6 sm:p-8 rounded-2xl border border-amber-500/30 space-y-6 shadow-xl relative overflow-hidden">
+            <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+            
+            <div>
+              <span class="text-xs font-extrabold text-amber-400 uppercase tracking-widest block mb-1">Recorde Oficial do Canal</span>
+              <h4 class="text-2xl font-black text-white">🐟 Robalo-Flecha de Itamaracá</h4>
+              <p class="text-xs text-slate-400 mt-1">Fisgado nas poças de recife com camarão vivo • Outubro 2026</p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-slate-900/90 p-4 rounded-xl border border-amber-500/20 text-center">
+                <span class="text-[10px] text-slate-400 uppercase font-bold block">Maior Peso</span>
+                <strong class="text-xl font-black text-amber-400 mt-1 block">12.4 kg</strong>
+              </div>
+              <div class="bg-slate-900/90 p-4 rounded-xl border border-amber-500/20 text-center">
+                <span class="text-[10px] text-slate-400 uppercase font-bold block">Linha Usada</span>
+                <strong class="text-xl font-black text-cyan-400 mt-1 block">0.25mm</strong>
+              </div>
+            </div>
+
+            <div class="bg-amber-500/10 p-4 rounded-xl border border-amber-400/30 text-xs text-slate-300 leading-relaxed">
+              <strong class="text-amber-400 block mb-1">⭐ Desafio da Semana:</strong>
+              "Bata o recorde enviando a foto do seu troféu no grupo do WhatsApp da comunidade com as hashtags do canal!"
+            </div>
+          </div>
+
+          <!-- Coluna Direita: Formulário de Registo de Troféu -->
+          <div class="lg:col-span-7 bg-slate-950/90 p-6 sm:p-8 rounded-2xl border border-cyan-500/30 shadow-xl space-y-5">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4">
+              <h4 class="text-lg font-black text-white flex items-center gap-2">
+                <span>📝 Registar Nova Captura</span>
+              </h4>
+              <span class="text-xs text-cyan-400 font-bold">Armazenamento Local</span>
+            </div>
+
+            <form id="trofeu-form" onsubmit="salvarTrofeu(event)" class="space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="text-xs font-bold text-slate-300 block mb-1.5">Seu Nome / Pescador</label>
+                  <input type="text" id="trofeu-nome" placeholder="Ex: Gabriel Arthur" required class="portal-field">
+                </div>
+                <div>
+                  <label class="text-xs font-bold text-slate-300 block mb-1.5">Espécie do Peixe</label>
+                  <input type="text" id="trofeu-especie" placeholder="Ex: Robalo, Tucunaré..." required class="portal-field">
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="text-xs font-bold text-slate-300 block mb-1.5">Peso Estimado (kg)</label>
+                  <input type="number" step="0.1" id="trofeu-peso" placeholder="Ex: 4.5" required class="portal-field">
+                </div>
+                <div>
+                  <label class="text-xs font-bold text-slate-300 block mb-1.5">Local da Fisgada</label>
+                  <input type="text" id="trofeu-local" placeholder="Ex: Pontal de Itamaracá" required class="portal-field">
+                </div>
+              </div>
+
+              <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 font-black text-sm uppercase tracking-wider transition shadow-lg">
+                🏆 Registar Troféu no Mural
+              </button>
+            </form>
+
+            <div id="lista-trofeus" class="space-y-2 mt-4 max-h-48 overflow-y-auto">
+              <div class="text-center text-xs text-slate-500 p-3">Nenhum troféu registado por ti ainda nesta sessão.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Simulador Desafio Interativo -->
+    <section id="simulador" class="py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="glass-card p-8 sm:p-10 rounded-3xl border-2 border-amber-400/40 shadow-2xl relative overflow-hidden bg-gradient-to-br from-[#071930]/90 via-[#030b17]/95 to-[#01050c]/95">
+        <div class="text-center max-w-xl mx-auto mb-8 relative z-10">
+          <span class="px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-extrabold uppercase tracking-widest">🎮 Simulador Interativo</span>
+          <h3 class="text-2xl sm:text-3xl font-black text-white mt-2">Desafio do Pescador: Você Sobrevivoria no Mar?</h3>
+        </div>
+        <div id="quiz-container" class="bg-slate-950/90 border border-amber-400/40 p-6 sm:p-8 rounded-2xl shadow-inner relative z-10 space-y-6 text-center">
+          <div class="flex justify-between items-center text-xs font-bold text-cyan-400 border-b border-white/10 pb-3">
+            <span id="quiz-progresso">Desafio 1 de 3</span>
+            <span id="quiz-pontos">Pontuação: 0 pts</span>
+          </div>
+          <div id="quiz-pergunta" class="text-lg font-bold text-white"></div>
+          <div id="quiz-opcoes" class="grid sm:grid-cols-2 gap-4"></div>
+          <div id="quiz-resposta" class="text-sm font-semibold hidden p-4 rounded-xl"></div>
+          <button id="quiz-btn-proximo" onclick="proximoDesafio()" class="hidden mx-auto px-6 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs uppercase tracking-wider transition">
+            Próximo Desafio ➔
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Depoimentos da Família e Inscritos -->
+    <section id="depoimentos" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-cyan-400 font-bold text-sm uppercase tracking-widest">Carinho da Comunidade</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">O que dizem os Inscritos e a Família</h2>
+        <p class="text-slate-400 mt-3">Mensagens de quem acompanha e apoia o canal Conversa de Pescador.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="glass-card p-6 rounded-2xl space-y-3">
+          <p class="text-amber-400 font-bold">⭐⭐⭐⭐⭐</p>
+          <p class="text-slate-300 text-sm leading-relaxed">"O tio Juarez explica muito bem o passo a passo da caranguejada e das rabanadas. Aprendi a fazer em casa com as dicas de utensílios!"</p>
+          <p class="text-xs text-cyan-400 font-semibold">— Márcia & Rafael (Curitiba)</p>
+        </div>
+        <div class="glass-card p-6 rounded-2xl space-y-3">
+          <p class="text-amber-400 font-bold">⭐⭐⭐⭐⭐</p>
+          <p class="text-slate-300 text-sm leading-relaxed">"As pescarias em Itamaracá são fantásticas. Dá gosto de ver a simplicidade e a alegria do canal. Sou inscrito fiel desde o início!"</p>
+          <p class="text-xs text-cyan-400 font-semibold">— Pescador Amigo (Recife - PE)</p>
+        </div>
+        <div class="glass-card p-6 rounded-2xl space-y-3">
+          <p class="text-amber-400 font-bold">⭐⭐⭐⭐⭐</p>
+          <p class="text-slate-300 text-sm leading-relaxed">"As dicas de nós e o manual de sobrevivência no mar são simplesmente fantásticos! Um portal completo que dá gosto de acompanhar direto de Floripa."</p>
+          <p class="text-xs text-cyan-400 font-semibold">— Carlos Emanuel (Florianópolis - SC)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Abismos Marinhos -->
+    <section id="profundezas" class="py-20 bg-[#040e1f] border-y border-cyan-500/15 reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="text-cyan-400 font-bold text-sm uppercase tracking-widest">Do Raso à Fossa das Marianas</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">Os Mistérios do Oceano: Camadas e Criaturas Abissais</h2>
+        </div>
+        <div class="space-y-6">
+          <div class="glass-card p-6 sm:p-8 rounded-2xl border-l-8 border-cyan-400">
+            <h3 class="text-xl font-black text-cyan-300 mb-2">1. Zona Epipelágica (0m a 200m) — Luz Solar</h3>
+            <p class="text-slate-300 text-sm">Onde robalos, papa-terras e cavalas habitam. 90% da pesca ocorre aqui.</p>
+          </div>
+          <div class="glass-card p-6 sm:p-8 rounded-2xl border-l-8 border-blue-500">
+            <h3 class="text-xl font-black text-blue-300 mb-2">2. Zona Mesopelágica (200m a 1.000m) — O Crepúsculo</h3>
+            <p class="text-slate-300 text-sm">Luz fraca e bioluminescência. Lar do Peixe-Lanterna e da Lula-Vampira.</p>
+          </div>
+          <div class="glass-card p-6 sm:p-8 rounded-2xl border-l-8 border-indigo-600">
+            <h3 class="text-xl font-black text-indigo-300 mb-2">3. Zona Batipelágica (1.000m a 4.000m) — A Meia-Noite</h3>
+            <p class="text-slate-300 text-sm">Escuridão total. Habitada pelo Peixe-Diabo-Negro (Anglerfish).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manual do YouTube -->
+    <section id="guia-criador" class="py-20 bg-gradient-to-b from-[#071930] to-[#020710] border-t-2 border-amber-500/40 reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="px-4 py-1.5 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-extrabold uppercase tracking-widest">
+            🎬 Academia do Criador — Crescimento no YouTube
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-black text-white mt-3">Como Crescer no YouTube com o Canal de Pesca</h2>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="glass-card p-6 rounded-2xl border-t-4 border-cyan-400">
+            <span class="text-2xl">📱</span>
+            <h3 class="text-lg font-extrabold text-white mt-2">1. Gravação na Praia & Enquadramento</h3>
+            <p class="text-sm text-slate-300 mt-2">Grave vídeos longos na horizontal (16:9) mostrando o ambiente e Shorts na vertical (9:16) com a fisgada.</p>
+          </div>
+          <div class="glass-card p-6 rounded-2xl border-t-4 border-amber-400">
+            <span class="text-2xl">⏱️</span>
+            <h3 class="text-lg font-extrabold text-white mt-2">2. Gancho nos Primeiros 15 Segundos</h3>
+            <p class="text-sm text-slate-300 mt-2">Mostre a vara envergando ou o peixe pulando logo no começo do vídeo antes da vinheta.</p>
+          </div>
+          <div class="glass-card p-6 rounded-2xl border-t-4 border-red-500">
+            <span class="text-2xl">🖼️</span>
+            <h3 class="text-lg font-extrabold text-white mt-2">3. Miniaturas (Capas) Irresistíveis</h3>
+            <p class="text-sm text-slate-300 mt-2">Use fotos suas segurando o peixe com expressão alegre e no máximo 3 palavras grandes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================================= -->
+  <!-- MODAL DE RECEITA DETALHADA                                        -->
+  <!-- ================================================================= -->
+  <div id="recipe-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4 overflow-y-auto">
+    <div class="bg-[#06182c] border-2 border-amber-400/50 rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl my-8 animate-modal">
+      <div class="relative h-56 sm:h-64">
+        <img id="modal-recipe-img" src="" alt="Receita" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#06182c] via-black/30 to-transparent"></div>
+        <button onclick="closeRecipeModal()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-black/70 hover:bg-red-600 text-white font-bold text-lg flex items-center justify-center transition">✕</button>
+        <div class="absolute bottom-4 left-6 right-6">
+          <span id="modal-recipe-tag" class="px-3 py-1 bg-amber-500 text-slate-950 text-xs font-extrabold rounded-full"></span>
+          <h3 id="modal-recipe-title" class="text-2xl sm:text-3xl font-black text-white mt-2"></h3>
+        </div>
+      </div>
+      <div class="p-6 sm:p-8 space-y-6 max-h-[65vh] overflow-y-auto">
+        <div class="flex flex-wrap gap-4 text-xs font-bold text-cyan-300 bg-cyan-950/50 p-3 rounded-xl border border-cyan-500/20 items-center justify-between">
+          <div class="flex gap-4">
+            <span id="modal-recipe-time"></span><span>•</span><span id="modal-recipe-yield"></span>
+          </div>
+          <a id="modal-recipe-video-link" href="" target="_blank" class="px-4 py-1.5 rounded-lg bg-red-600 hover:bg-red-500 text-white font-bold text-xs flex items-center gap-1.5 transition shadow">
+            ▶ Assistir Vídeo no YouTube ↗
+          </a>
+        </div>
+        <div>
+          <h4 class="text-lg font-extrabold text-amber-400 mb-3">🛒 Ingredientes & Medidas</h4>
+          <ul id="modal-recipe-ingredients" class="space-y-2 text-sm text-slate-200 list-disc list-inside bg-slate-950/60 p-4 rounded-2xl border border-white/10"></ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-extrabold text-cyan-400 mb-3">👨‍🍳 Modo de Preparo Passo a Passo</h4>
+          <ol id="modal-recipe-steps" class="space-y-3 text-sm text-slate-200 list-decimal list-inside bg-slate-950/60 p-4 rounded-2xl border border-white/10"></ol>
+        </div>
+        <div class="bg-purple-950/40 border-2 border-purple-500/40 p-5 rounded-2xl space-y-2">
+          <h4 class="text-base font-extrabold text-purple-300">🛠️ Adaptação de Utensílios:</h4>
+          <p id="modal-recipe-adaptations" class="text-xs sm:text-sm text-purple-200 leading-relaxed"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================================ -->
+  <!-- ÁREA EXTRA: CENTRAL DE EXPERIÊNCIA DO PESCADOR                    -->
+  <!-- ================================================================ -->
+  <section id="central-pescador" class="portal-extra py-20 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="portal-section-heading mb-12">
+        <span class="portal-eyebrow">Central do pescador • Ferramentas extras</span>
+        <h2 class="portal-title">Sua próxima pescaria começa aqui</h2>
+        <p class="portal-lead">Organize seus equipamentos, registre momentos especiais e consulte ferramentas práticas em uma experiência mais completa.</p>
+      </div>
+      <div class="grid lg:grid-cols-3 gap-5 mb-8">
+        <article class="portal-panel p-6">
+          <div class="portal-card-icon mb-4">🧭</div>
+          <h3 class="text-xl font-black text-white">Planejamento inteligente</h3>
+          <p class="text-sm text-slate-400 mt-2 leading-relaxed">Monte uma lista rápida do que levar e acompanhe o preparo antes de sair.</p>
+          <a href="#checklist-pescaria" class="portal-button mt-5">Abrir checklist <span>→</span></a>
+        </article>
+        <article class="portal-panel p-6">
+          <div class="portal-card-icon mb-4">📓</div>
+          <h3 class="text-xl font-black text-white">Diário de pescaria</h3>
+          <p class="text-sm text-slate-400 mt-2 leading-relaxed">Guarde local, data, observações e lembranças de cada experiência.</p>
+          <a href="#diario-pescaria" class="portal-button mt-5">Registrar pescaria <span>→</span></a>
+        </article>
+        <article class="portal-panel p-6">
+          <div class="portal-card-icon mb-4">⭐</div>
+          <h3 class="text-xl font-black text-white">Conteúdo favorito</h3>
+          <p class="text-sm text-slate-400 mt-2 leading-relaxed">Marque conteúdos importantes para encontrar novamente com facilidade.</p>
+          <button type="button" class="portal-button mt-5" id="show-favorites">Ver favoritos <span>→</span></button>
+        </article>
+      </div>
+      <div class="grid lg:grid-cols-12 gap-6">
+        <div id="checklist-pescaria" class="portal-panel p-6 sm:p-8 lg:col-span-7">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+            <div>
+              <span class="portal-chip">🎒 Preparação</span>
+              <h3 class="text-2xl font-black text-white mt-3">Checklist da pescaria</h3>
+              <p class="text-sm text-slate-400 mt-1">Marque cada item conforme organiza seus materiais.</p>
+            </div>
+            <button type="button" id="reset-checklist" class="portal-button portal-button-muted text-xs">Reiniciar lista</button>
+          </div>
+          <div class="flex items-center justify-between text-xs text-cyan-200 font-bold mb-2"><span>Progresso da preparação</span><span id="checklist-count">0 de 16</span></div>
+          <div class="portal-progress-track mb-5"><div id="checklist-progress" class="portal-progress-fill"></div></div>
+          <div id="checklist-items" class="grid sm:grid-cols-2 gap-2">
+            <label class="portal-check-row"><input type="checkbox"><span>Vara e molinete ou carretilha</span></label>
+            <label class="portal-check-row"><input type="checkbox"><span>Linhas e líderes revisados</span></label>
+            <label class="portal-check-row"><input type="checkbox"><span>Anzóis e snaps adequados</span></label>
+            <label class="portal-check-row"><input type="checkbox"><span>Iscas e acessórios</span></label>
+            <label class="portal-check-row"><input type="checkbox"><span>Alicate e ferramentas</span></label>
+            <label class="portal-check-row"><input type="checkbox"><span>Estojo organizado</span></label>
+            <label class="portal-check-row"><input type="checkbox"><span>Água potável</span></label>
+            <label class="portal-check-row"><input type="checkbox"><span>Lanche e alimentação</span></label>
+            <label class="portal-check-row"><input type="checkbox"><span>Protetor solar</span></label>
+            <label class="portal-check-row"><input type="checkbox"><span>Boné e roupa adequada</span></label>
+            <label class="portal-check-row"><input type="checkbox"><span>Calçado apropriado</span></label>
+            <label class="portal-check-row"><input type="checkbox"><span>Documento e contatos</span></label>
+            <label class="portal-check-row"><input type="checkbox"><span>Celular carregado</span></label>
+            <label class="portal-check-row"><input type="checkbox"><span>Carregador ou bateria extra</span></label>
+            <label class="portal-check-row"><input type="checkbox"><span>Previsão e condições verificadas</span></label>
+            <label class="portal-check-row"><input type="checkbox"><span>Plano de segurança combinado</span></label>
+          </div>
+          <p class="portal-note mt-5">A lista é um lembrete geral. Antes de qualquer saída, confira as condições reais do local, as regras aplicáveis e os equipamentos de segurança adequados.</p>
+        </div>
+        <div class="portal-panel p-6 sm:p-8 lg:col-span-5">
+          <span class="portal-chip">🌊 Antes de sair</span>
+          <h3 class="text-2xl font-black text-white mt-3">Conferência rápida</h3>
+          <div class="portal-timeline mt-6">
+            <div class="portal-timeline-item"><h4 class="font-extrabold text-cyan-200">Consulte fontes oficiais</h4><p class="text-sm text-slate-400 mt-1">Confira avisos meteorológicos, condições marítimas e orientações das autoridades.</p></div>
+            <div class="portal-timeline-item"><h4 class="font-extrabold text-cyan-200">Avise alguém sobre o roteiro</h4><p class="text-sm text-slate-400 mt-1">Compartilhe o destino previsto e o horário aproximado de retorno.</p></div>
+            <div class="portal-timeline-item"><h4 class="font-extrabold text-cyan-200">Respeite as regras locais</h4><p class="text-sm text-slate-400 mt-1">Verifique períodos de defeso, tamanhos mínimos e áreas com restrições.</p></div>
+            <div class="portal-timeline-item"><h4 class="font-extrabold text-cyan-200">Priorize a segurança</h4><p class="text-sm text-slate-400 mt-1">Não arrisque a saída em condições adversas e utilize itens de segurança apropriados.</p></div>
+          </div>
+          <div class="portal-divider"></div>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="portal-stat"><strong>01</strong><span>Planejar</span></div>
+            <div class="portal-stat"><strong>02</strong><span>Conferir</span></div>
+            <div class="portal-stat"><strong>03</strong><span>Comunicar</span></div>
+            <div class="portal-stat"><strong>04</strong><span>Preservar</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="diario-pescaria" class="portal-extra py-20 px-4 sm:px-6 lg:px-8 bg-[#030b17] border-y border-cyan-500/10">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-5">
+        <span class="portal-eyebrow">Memórias à beira-mar</span>
+        <h2 class="portal-title">Diário de pescaria</h2>
+        <p class="portal-lead">Registre suas experiências e construa um histórico pessoal. Os registros ficam salvos neste navegador.</p>
+        <div class="portal-note mt-6">Evite registrar dados pessoais sensíveis. Este diário é local e não envia as informações para um servidor.</div>
+      </div>
+      <div class="portal-panel p-6 sm:p-8 lg:col-span-7">
+        <form id="fishing-log-form" class="grid sm:grid-cols-2 gap-4">
+          <label class="text-sm font-bold text-slate-300">Data<input class="portal-field mt-2" type="date" id="log-date" required></label>
+          <label class="text-sm font-bold text-slate-300">Local da pescaria<input class="portal-field mt-2" id="log-place" placeholder="Ex.: Itamaracá" maxlength="70" required></label>
+          <label class="text-sm font-bold text-slate-300">Condições observadas<select class="portal-field mt-2" id="log-conditions"><option>Mar calmo</option><option>Mar agitado</option><option>Vento moderado</option><option>Chuva ou instabilidade</option><option>Outra condição</option></select></label>
+          <label class="text-sm font-bold text-slate-300">Espécie observada<input class="portal-field mt-2" id="log-species" placeholder="Opcional" maxlength="70"></label>
+          <label class="text-sm font-bold text-slate-300 sm:col-span-2">Anotações<textarea class="portal-field mt-2" id="log-notes" rows="4" maxlength="600" placeholder="Conte como foi a experiência..."></textarea></label>
+          <div class="sm:col-span-2 flex flex-wrap gap-3"><button class="portal-button portal-button-gold" type="submit">＋ Salvar registro</button><button class="portal-button portal-button-muted" type="reset">Limpar formulário</button></div>
+        </form>
+        <div class="portal-divider"></div>
+        <div class="flex items-center justify-between gap-3 mb-4"><h3 class="text-lg font-black text-white">Registros recentes</h3><span id="log-total" class="portal-chip">0 registros</span></div>
+        <div id="fishing-log-list" class="space-y-3"><div class="portal-empty-state">Suas próximas lembranças aparecerão aqui.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="biblioteca-dicas" class="portal-extra py-20 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="portal-section-heading mb-12"><span class="portal-eyebrow">Biblioteca prática</span><h2 class="portal-title">Dicas para aproveitar melhor cada saída</h2><p class="portal-lead">Conteúdo complementar organizado em pequenas orientações para consulta rápida.</p></div>
+      <div id="portal-tips-grid" class="portal-grid-auto">
+        <article class="portal-card portal-tip-card p-5"><span class="portal-tip-number">DICA 01</span><h3>Organização antes da saída</h3><p>Revise os materiais com antecedência para evitar esquecer itens importantes.</p></article>
+        <article class="portal-card portal-tip-card p-5"><span class="portal-tip-number">DICA 02</span><h3>Conheça o equipamento</h3><p>Leia as recomendações do fabricante e use cada componente dentro dos limites indicados.</p></article>
+        <article class="portal-card portal-tip-card p-5"><span class="portal-tip-number">DICA 03</span><h3>Cuide das linhas</h3><p>Inspecione a linha em busca de desgaste e substitua trechos comprometidos.</p></article>
+        <article class="portal-card portal-tip-card p-5"><span class="portal-tip-number">DICA 04</span><h3>Respeite o ambiente</h3><p>Recolha resíduos e não deixe materiais descartáveis na praia ou na água.</p></article>
+        <article class="portal-card portal-tip-card p-5"><span class="portal-tip-number">DICA 05</span><h3>Observe o cenário</h3><p>Observe vento, correnteza, ondas e mudanças repentinas nas condições do local.</p></article>
+        <article class="portal-card portal-tip-card p-5"><span class="portal-tip-number">DICA 06</span><h3>Registre aprendizados</h3><p>Anote o que funcionou e o que pode ser melhorado para a próxima experiência.</p></article>
+        <article class="portal-card portal-tip-card p-5"><span class="portal-tip-number">DICA 07</span><h3>Preserve as espécies</h3><p>Informe-se sobre tamanhos mínimos, períodos de defeso e regras da região.</p></article>
+        <article class="portal-card portal-tip-card p-5"><span class="portal-tip-number">DICA 08</span><h3>Compartilhe conhecimento</h3><p>Troque experiências com respeito e valorize informações verificadas.</p></article>
+        <article class="portal-card portal-tip-card p-5"><span class="portal-tip-number">DICA 09</span><h3>Hidrate-se</h3><p>Leve água suficiente e faça pausas, especialmente em dias quentes.</p></article>
+        <article class="portal-card portal-tip-card p-5"><span class="portal-tip-number">DICA 10</span><h3>Proteja-se do sol</h3><p>Use proteção adequada e reaplique conforme as instruções do produto.</p></article>
+        <article class="portal-card portal-tip-card p-5"><span class="portal-tip-number">DICA 11</span><h3>Confira a previsão</h3><p>Consulte fontes meteorológicas confiáveis e acompanhe atualizações durante o dia.</p></article>
+        <article class="portal-card portal-tip-card p-5"><span class="portal-tip-number">DICA 12</span><h3>Evite improvisos perigosos</h3><p>Não utilize equipamentos danificados nem tente resolver situações arriscadas sem preparo.</p></article>
+      </div>
+      <div class="text-center mt-9"><button id="tips-more" class="portal-button">Mostrar mais orientações <span>↓</span></button></div>
+    </div>
+  </section>
+
+  <section id="perguntas-frequentes" class="portal-extra py-20 px-4 sm:px-6 lg:px-8 bg-[#030b17] border-y border-cyan-500/10">
+    <div class="max-w-4xl mx-auto">
+      <div class="portal-section-heading mb-10"><span class="portal-eyebrow">Central de ajuda</span><h2 class="portal-title">Perguntas frequentes</h2><p class="portal-lead">Respostas rápidas para navegar e aproveitar os recursos deste portal.</p></div>
+      <div class="space-y-3" id="portal-faq-list">
+        <details class="portal-card p-5"><summary class="font-extrabold text-white cursor-pointer">Como encontro os vídeos do canal?</summary><p class="text-sm text-slate-400 mt-3 leading-relaxed">Use a seção de vídeos e os links para abrir o canal oficial no YouTube.</p></details>
+        <details class="portal-card p-5"><summary class="font-extrabold text-white cursor-pointer">Como salvo um conteúdo favorito?</summary><p class="text-sm text-slate-400 mt-3 leading-relaxed">Use o botão de favorito que aparece nos conteúdos compatíveis. A lista fica neste navegador.</p></details>
+        <details class="portal-card p-5"><summary class="font-extrabold text-white cursor-pointer">Onde ficam os registros do diário?</summary><p class="text-sm text-slate-400 mt-3 leading-relaxed">Os registros são armazenados localmente no navegador utilizado e não são sincronizados entre dispositivos.</p></details>
+        <details class="portal-card p-5"><summary class="font-extrabold text-white cursor-pointer">O portal informa a maré em tempo real?</summary><p class="text-sm text-slate-400 mt-3 leading-relaxed">Não. Consulte sempre uma tábua de marés oficial e atualizada para o local e a data desejados.</p></details>
+        <details class="portal-card p-5"><summary class="font-extrabold text-white cursor-pointer">Posso usar no celular?</summary><p class="text-sm text-slate-400 mt-3 leading-relaxed">Sim. O layout complementar se adapta a telas menores e pode ser utilizado em navegadores modernos.</p></details>
+        <details class="portal-card p-5"><summary class="font-extrabold text-white cursor-pointer">Como faço para compartilhar o portal?</summary><p class="text-sm text-slate-400 mt-3 leading-relaxed">Use o botão de compartilhamento existente no cabeçalho ou no rodapé.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <div id="portal-search-modal" class="portal-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="portal-search-title">
+    <div class="portal-modal-card">
+      <div class="flex items-center justify-between gap-4 mb-5"><div><span class="portal-eyebrow">Busca rápida</span><h2 id="portal-search-title" class="text-2xl font-black text-white mt-1">O que você procura?</h2></div><button type="button" class="portal-button portal-button-muted" data-close-modal="portal-search-modal" aria-label="Fechar busca">✕</button></div>
+      <input id="portal-search-input" class="portal-field" type="search" placeholder="Buscar vídeos, receitas, dicas..." autocomplete="off">
+      <div id="portal-search-results" class="portal-search-results mt-4"><p class="portal-result-empty">Digite um termo para pesquisar nesta página.</p></div>
+      <p class="text-xs text-slate-500 mt-4">Dica: pressione <span class="portal-kbd">Ctrl</span> + <span class="portal-kbd">K</span> para abrir a busca.</p>
+    </div>
+  </div>
+
+  <div id="portal-favorites-modal" class="portal-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="portal-favorites-title">
+    <div class="portal-modal-card">
+      <div class="flex items-center justify-between gap-4 mb-5"><div><span class="portal-eyebrow">Sua coleção</span><h2 id="portal-favorites-title" class="text-2xl font-black text-white mt-1">Conteúdos favoritos</h2></div><button type="button" class="portal-button portal-button-muted" data-close-modal="portal-favorites-modal" aria-label="Fechar favoritos">✕</button></div>
+      <div id="portal-favorites-list" class="space-y-3"><div class="portal-empty-state">Você ainda não marcou nenhum favorito.</div></div>
+    </div>
+  </div>
+
+  <div id="portal-toast" class="portal-toast" role="status" aria-live="polite"></div>
+  <div id="portal-top-progress" class="portal-top-progress"></div>
+  <div class="portal-floating-tools" aria-label="Ferramentas rápidas">
+    <button type="button" id="portal-open-search" class="portal-float-btn" title="Pesquisar" aria-label="Pesquisar">⌕</button>
+    <button type="button" id="portal-back-top" class="portal-float-btn" title="Voltar ao topo" aria-label="Voltar ao topo">↑</button>
+  </div>
+
+  <footer class="bg-[#01050c] border-t border-cyan-500/20 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <img src="juarez.jpg" onerror="if(!this.dataset.tried){this.dataset.tried=true;this.src='juarez.jpg.jpg';}" alt="Juarez" class="w-12 h-12 rounded-full object-cover border border-cyan-400">
+        <div>
+          <p class="font-display font-bold text-white">Conversa de Pescador — Juarez Ribeiro</p>
+          <p class="text-xs text-slate-400">816 Inscritos • 111 Vídeos • Olinda & Itamaracá - PE</p>
+        </div>
+      </div>
+      <button onclick="shareSiteWhatsApp()" class="px-4 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition">
+        Compartilhar no WhatsApp
+      </button>
+    </div>
+  </footer>
+
+  <!-- Script principal integrado -->
+  <script src="script.js"></script>
+
+  <script id="portal-enhancements-script">
+    (() => {
+      'use strict';
+      const $ = (selector, root = document) => root.querySelector(selector);
+      const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+      const safeRead = (key, fallback) => {
+        try { return JSON.parse(localStorage.getItem(key)) ?? fallback; }
+        catch (error) { return fallback; }
+      };
+      const safeWrite = (key, value) => {
+        try { localStorage.setItem(key, JSON.stringify(value)); return true; }
+        catch (error) { showToast('Não foi possível salvar neste navegador.'); return false; }
+      };
+      let toastTimer;
+      function showToast(message) {
+        const toast = $('#portal-toast');
+        if (!toast) return;
+        toast.textContent = message;
+        toast.classList.add('is-visible');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 2600);
+      }
+      function openModal(id) {
+        const modal = document.getElementById(id);
+        if (!modal) return;
+        modal.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+        const field = $('input', modal);
+        if (field) setTimeout(() => field.focus(), 80);
+      }
+      function closeModal(modal) {
+        if (!modal) return;
+        modal.classList.remove('is-open');
+        if (!$('.portal-modal-backdrop.is-open')) document.body.style.overflow = '';
+      }
+      $$('[data-close-modal]').forEach(button => {
+        button.addEventListener('click', () => closeModal(document.getElementById(button.dataset.closeModal)));
+      });
+      $$('.portal-modal-backdrop').forEach(modal => {
+        modal.addEventListener('click', event => { if (event.target === modal) closeModal(modal); });
+      });
+      document.addEventListener('keydown', event => {
+        if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+          event.preventDefault(); openModal('portal-search-modal');
+        }
+        if (event.key === 'Escape') $$('.portal-modal-backdrop.is-open').forEach(closeModal);
+      });
+      $('#portal-open-search')?.addEventListener('click', () => openModal('portal-search-modal'));
+      $('#show-favorites')?.addEventListener('click', () => { renderFavorites(); openModal('portal-favorites-modal'); });
+      const progress = $('#portal-top-progress');
+      function updateScrollTools() {
+        const available = document.documentElement.scrollHeight - window.innerHeight;
+        const percent = available > 0 ? (window.scrollY / available) * 100 : 0;
+        if (progress) progress.style.width = `${Math.min(100, percent)}%`;
+        const back = $('#portal-back-top');
+        if (back) back.style.opacity = window.scrollY > 450 ? '1' : '.55';
+      }
+      window.addEventListener('scroll', updateScrollTools, { passive: true });
+      updateScrollTools();
+      $('#portal-back-top')?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+      const clickAnimations = ['portal-click-pop', 'portal-click-glow', 'portal-click-tilt', 'portal-click-bounce', 'portal-click-shake', 'portal-click-flip'];
+      let animationIndex = 0;
+      document.addEventListener('click', event => {
+        const target = event.target.closest('button, a, summary, [role="button"]');
+        if (!target || target.closest('.portal-modal-backdrop')) return;
+        const animation = clickAnimations[animationIndex % clickAnimations.length];
+        animationIndex += 1;
+        target.classList.remove(...clickAnimations);
+        void target.offsetWidth;
+        target.classList.add(animation);
+        setTimeout(() => target.classList.remove(animation), 650);
+        if (target instanceof HTMLElement) {
+          const rect = target.getBoundingClientRect();
+          const diameter = Math.max(rect.width, rect.height) * .45;
+          const ripple = document.createElement('span');
+          ripple.className = 'portal-ripple';
+          ripple.style.width = `${diameter}px`;
+          ripple.style.height = `${diameter}px`;
+          ripple.style.left = `${event.clientX - rect.left - diameter / 2}px`;
+          ripple.style.top = `${event.clientY - rect.top - diameter / 2}px`;
+          if (getComputedStyle(target).position === 'static') target.style.position = 'relative';
+          target.style.overflow = 'hidden';
+          target.appendChild(ripple);
+          setTimeout(() => ripple.remove(), 700);
+        }
+      }, true);
+      const revealItems = $$('.portal-extra .portal-card, .portal-extra .portal-panel, .portal-extra .portal-section-heading');
+      revealItems.forEach(item => item.classList.add('portal-reveal'));
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-in');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: .12 });
+        revealItems.forEach(item => observer.observe(item));
+      } else revealItems.forEach(item => item.classList.add('is-in'));
+      const checklist = $('#checklist-items');
+      const checklistKey = 'conversaPescadorChecklistV1';
+      function updateChecklist() {
+        if (!checklist) return;
+        const boxes = $$('input[type="checkbox"]', checklist);
+        const checked = boxes.filter(box => box.checked).length;
+        const count = $('#checklist-count');
+        const bar = $('#checklist-progress');
+        if (count) count.textContent = `${checked} de ${boxes.length}`;
+        if (bar) bar.style.width = `${boxes.length ? checked / boxes.length * 100 : 0}%`;
+        safeWrite(checklistKey, boxes.map(box => box.checked));
+      }
+      const savedChecks = safeRead(checklistKey, []);
+      if (checklist) {
+        $$('input[type="checkbox"]', checklist).forEach((box, index) => { box.checked = Boolean(savedChecks[index]); });
+        checklist.addEventListener('change', updateChecklist);
+        updateChecklist();
+      }
+      $('#reset-checklist')?.addEventListener('click', () => {
+        if (!checklist) return;
+        $$('input[type="checkbox"]', checklist).forEach(box => { box.checked = false; });
+        updateChecklist();
+        showToast('Checklist reiniciado.');
+      });
+      const logKey = 'conversaPescadorLogsV1';
+      let logs = safeRead(logKey, []);
+      function renderLogs() {
+        const list = $('#fishing-log-list');
+        const total = $('#log-total');
+        if (!list) return;
+        if (total) total.textContent = `${logs.length} ${logs.length === 1 ? 'registro' : 'registros'}`;
+        if (!logs.length) {
+          list.innerHTML = '<div class="portal-empty-state">Suas próximas lembranças aparecerão aqui.</div>';
+          return;
+        }
+        list.innerHTML = logs.map((log, index) => `
+          <article class="portal-card p-4">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div><span class="portal-chip">${escapeHTML(log.date)}</span><h4 class="font-black text-white mt-2">${escapeHTML(log.place)}</h4></div>
+              <button type="button" class="portal-button portal-button-muted text-xs" data-delete-log="${index}">Excluir</button>
+            </div>
+            <p class="text-xs text-cyan-200 mt-2">${escapeHTML(log.conditions)}${log.species ? ` • ${escapeHTML(log.species)}` : ''}</p>
+            ${log.notes ? `<p class="text-sm text-slate-400 mt-3 leading-relaxed">${escapeHTML(log.notes)}</p>` : ''}
+          </article>`).join('');
+      }
+      function escapeHTML(value) {
+        return String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+      }
+      $('#fishing-log-form')?.addEventListener('submit', event => {
+        event.preventDefault();
+        const date = $('#log-date')?.value;
+        const place = $('#log-place')?.value.trim();
+        if (!date || !place) return showToast('Informe a data e o local.');
+        logs.unshift({ date, place, conditions: $('#log-conditions').value, species: $('#log-species').value.trim(), notes: $('#log-notes').value.trim() });
+        logs = logs.slice(0, 50);
+        safeWrite(logKey, logs);
+        renderLogs();
+        event.currentTarget.reset();
+        showToast('Registro salvo neste navegador.');
+      });
+      $('#fishing-log-list')?.addEventListener('click', event => {
+        const button = event.target.closest('[data-delete-log]');
+        if (!button) return;
+        logs.splice(Number(button.dataset.deleteLog), 1);
+        safeWrite(logKey, logs);
+        renderLogs();
+        showToast('Registro excluído.');
+      });
+      renderLogs();
+      const dateField = $('#log-date');
+      if (dateField && !dateField.value) dateField.value = new Date().toISOString().slice(0, 10);
+      const searchInput = $('#portal-search-input');
+      const searchResults = $('#portal-search-results');
+      function performSearch(query) {
+        if (!searchResults) return;
+        const normalized = query.trim().toLocaleLowerCase('pt-BR');
+        if (normalized.length < 2) {
+          searchResults.innerHTML = '<p class="portal-result-empty">Digite pelo menos duas letras para pesquisar.</p>';
+          return;
+        }
+        const sections = $$('main section[id], body > section[id]');
+        const results = sections.map(section => {
+          const heading = $('h1, h2, h3', section);
+          const title = heading?.textContent.trim() || section.id;
+          const text = section.textContent.toLocaleLowerCase('pt-BR');
+          return { id: section.id, title, text, excerpt: section.textContent.trim().replace(/\s+/g, ' ').slice(0, 150) };
+        }).filter(item => item.text.includes(normalized)).slice(0, 10);
+        if (!results.length) {
+          searchResults.innerHTML = '<p class="portal-result-empty">Nenhum resultado encontrado nesta página.</p>';
+          return;
+        }
+        searchResults.innerHTML = results.map(item => `<a class="portal-search-result" href="#${encodeURIComponent(item.id)}"><strong>${escapeHTML(item.title)}</strong><span class="block text-xs text-slate-400 mt-1">${escapeHTML(item.excerpt)}...</span></a>`).join('');
+        $$('a', searchResults).forEach(link => link.addEventListener('click', () => closeModal($('#portal-search-modal'))));
+      }
+      searchInput?.addEventListener('input', event => performSearch(event.target.value));
+      const favoriteKey = 'conversaPescadorFavoritesV1';
+      let favorites = safeRead(favoriteKey, []);
+      function renderFavorites() {
+        const list = $('#portal-favorites-list');
+        if (!list) return;
+        if (!favorites.length) {
+          list.innerHTML = '<div class="portal-empty-state">Você ainda não marcou nenhum favorito.</div>';
+          return;
+        }
+        list.innerHTML = favorites.map((item, index) => `<div class="portal-card p-4 flex items-center justify-between gap-3"><div><strong class="text-white">${escapeHTML(item.title)}</strong><p class="text-xs text-slate-400 mt-1">${escapeHTML(item.section)}</p></div><button class="portal-button portal-button-muted text-xs" data-remove-favorite="${index}">Remover</button></div>`).join('');
+      }
+      document.addEventListener('click', event => {
+        const remove = event.target.closest('[data-remove-favorite]');
+        if (!remove) return;
+        favorites.splice(Number(remove.dataset.removeFavorite), 1);
+        safeWrite(favoriteKey, favorites);
+        renderFavorites();
+      });
+      const favoriteTargets = $$('main section h2, main section h3');
+      favoriteTargets.forEach((heading, index) => {
+        if (!heading.textContent.trim()) return;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'portal-button portal-button-muted portal-favorite text-xs mt-3';
+        button.textContent = '☆ Salvar favorito';
+        button.setAttribute('aria-label', `Salvar ${heading.textContent.trim()} nos favoritos`);
+        heading.parentElement?.appendChild(button);
+        button.addEventListener('click', () => {
+          const title = heading.textContent.trim();
+          const section = heading.closest('section');
+          const exists = favorites.some(item => item.title === title);
+          if (exists) {
+            favorites = favorites.filter(item => item.title !== title);
+            button.classList.remove('active');
+            button.textContent = '☆ Salvar favorito';
+            showToast('Favorito removido.');
+          } else {
+            favorites.unshift({ title, section: section?.id || 'Portal' });
+            favorites = favorites.slice(0, 40);
+            button.classList.add('active');
+            button.textContent = '★ Salvo';
+            showToast('Conteúdo adicionado aos favoritos.');
+          }
+          safeWrite(favoriteKey, favorites);
+        });
+        if (favorites.some(item => item.title === heading.textContent.trim())) {
+          button.classList.add('active');
+          button.textContent = '★ Salvo';
+        }
+      });
+      const extraTips = [
+        ['13', 'Cuide do material após o uso', 'Limpe e seque os equipamentos conforme as orientações do fabricante.'],
+        ['14', 'Armazene com atenção', 'Guarde varas e acessórios em local protegido de calor excessivo e umidade.'],
+        ['15', 'Confira os nós', 'Revise os nós antes de usar o conjunto e substitua montagens desgastadas.'],
+        ['16', 'Mantenha o local limpo', 'Leve um recipiente para guardar resíduos e descarte tudo corretamente.'],
+        ['17', 'Respeite outros pescadores', 'Mantenha distância adequada e evite cruzar linhas de outras pessoas.'],
+        ['18', 'Conheça o acesso', 'Planeje como chegar e sair do local sem depender de improvisos.'],
+        ['19', 'Observe os avisos', 'Siga sinalizações, orientações de salva-vidas e restrições ambientais.'],
+        ['20', 'Registre suas dúvidas', 'Anote perguntas para pesquisar depois em fontes confiáveis.'],
+        ['21', 'Compartilhe com responsabilidade', 'Ao publicar uma captura, informe contexto verdadeiro e evite divulgar locais sensíveis.'],
+        ['22', 'Aprenda continuamente', 'Compare experiências e procure materiais educativos de fontes reconhecidas.'],
+        ['23', 'Verifique os acessórios', 'Observe ferrugem, rachaduras e desgaste antes de cada uso.'],
+        ['24', 'Tenha um plano alternativo', 'Considere adiar a atividade caso o tempo ou o mar mudem.']
+      ];
+      let tipsExpanded = false;
+      $('#tips-more')?.addEventListener('click', event => {
+        if (tipsExpanded) return showToast('Todas as orientações extras já estão exibidas.');
+        const grid = $('#portal-tips-grid');
+        extraTips.forEach(([number, title, description]) => {
+          const article = document.createElement('article');
+          article.className = 'portal-card portal-tip-card p-5';
+          article.innerHTML = `<span class="portal-tip-number">DICA ${number}</span><h3>${escapeHTML(title)}</h3><p>${escapeHTML(description)}</p>`;
+          grid.appendChild(article);
+        });
+        tipsExpanded = true;
+        event.currentTarget.textContent = 'Todas as orientações exibidas ✓';
+        event.currentTarget.disabled = true;
+        event.currentTarget.classList.add('opacity-60');
+      });
+      $$('a[href^="#"]').forEach(link => {
+        link.addEventListener('click', () => {
+          const target = document.getElementById(decodeURIComponent(link.getAttribute('href').slice(1)));
+          if (target) target.setAttribute('tabindex', '-1');
+        });
+      });
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') updateScrollTools();
+      });
+      window.addEventListener('online', () => showToast('Conexão restabelecida.'));
+      window.addEventListener('offline', () => showToast('Você está sem conexão. Recursos locais continuam disponíveis.'));
+      console.info('Conversa de Pescador: recursos complementares carregados.');
+    })();
+  </script>
+</body>
+</html>
